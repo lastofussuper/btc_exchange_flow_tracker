@@ -1,0 +1,1802 @@
+[
+  {
+    "trade_id": "35207215",
+    "exchange": "coinbase",
+    "timestamp": 1777321187740,
+    "iso_time": "2026-04-27T20:19:47.740000+00:00",
+    "side": "sell",
+    "price": 76962.3,
+    "amount": 0.0185657
+  },
+  {
+    "trade_id": "35207219",
+    "exchange": "coinbase",
+    "timestamp": 1777321187742,
+    "iso_time": "2026-04-27T20:19:47.742000+00:00",
+    "side": "sell",
+    "price": 76973.0,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207220",
+    "exchange": "coinbase",
+    "timestamp": 1777321187742,
+    "iso_time": "2026-04-27T20:19:47.742000+00:00",
+    "side": "sell",
+    "price": 76973.0,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207221",
+    "exchange": "coinbase",
+    "timestamp": 1777321187742,
+    "iso_time": "2026-04-27T20:19:47.742000+00:00",
+    "side": "sell",
+    "price": 76973.24,
+    "amount": 0.001796
+  },
+  {
+    "trade_id": "35207222",
+    "exchange": "coinbase",
+    "timestamp": 1777321187742,
+    "iso_time": "2026-04-27T20:19:47.742000+00:00",
+    "side": "sell",
+    "price": 76976.72,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207223",
+    "exchange": "coinbase",
+    "timestamp": 1777321692983,
+    "iso_time": "2026-04-27T20:28:12.983000+00:00",
+    "side": "sell",
+    "price": 77004.58,
+    "amount": 0.00405404
+  },
+  {
+    "trade_id": "35207224",
+    "exchange": "coinbase",
+    "timestamp": 1777321692983,
+    "iso_time": "2026-04-27T20:28:12.983000+00:00",
+    "side": "sell",
+    "price": 77005.8,
+    "amount": 0.02625099
+  },
+  {
+    "trade_id": "35207225",
+    "exchange": "coinbase",
+    "timestamp": 1777321980091,
+    "iso_time": "2026-04-27T20:33:00.091000+00:00",
+    "side": "buy",
+    "price": 77020.2,
+    "amount": 1.2e-07
+  },
+  {
+    "trade_id": "35207226",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77030.51,
+    "amount": 1.249e-05
+  },
+  {
+    "trade_id": "35207227",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77033.22,
+    "amount": 0.00405099
+  },
+  {
+    "trade_id": "35207228",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77034.14,
+    "amount": 0.00268
+  },
+  {
+    "trade_id": "35207229",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77035.3,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207230",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77038.55,
+    "amount": 0.02137401
+  },
+  {
+    "trade_id": "35207231",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77042.05,
+    "amount": 0.0261535
+  },
+  {
+    "trade_id": "35207232",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77042.82,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207233",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77042.82,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207234",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77043.53,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207235",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77051.5,
+    "amount": 0.002054
+  },
+  {
+    "trade_id": "35207236",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77051.99,
+    "amount": 1.1e-07
+  },
+  {
+    "trade_id": "35207237",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77052.07,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207238",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77060.83,
+    "amount": 0.00519428
+  },
+  {
+    "trade_id": "35207239",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77060.85,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207240",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77061.6,
+    "amount": 0.00405099
+  },
+  {
+    "trade_id": "35207241",
+    "exchange": "coinbase",
+    "timestamp": 1777322237157,
+    "iso_time": "2026-04-27T20:37:17.157000+00:00",
+    "side": "sell",
+    "price": 77025.25,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207242",
+    "exchange": "coinbase",
+    "timestamp": 1777322237180,
+    "iso_time": "2026-04-27T20:37:17.180000+00:00",
+    "side": "sell",
+    "price": 77060.85,
+    "amount": 0.00584523
+  },
+  {
+    "trade_id": "35207243",
+    "exchange": "coinbase",
+    "timestamp": 1777322237180,
+    "iso_time": "2026-04-27T20:37:17.180000+00:00",
+    "side": "sell",
+    "price": 77060.85,
+    "amount": 0.01415477
+  },
+  {
+    "trade_id": "35207244",
+    "exchange": "coinbase",
+    "timestamp": 1777322237180,
+    "iso_time": "2026-04-27T20:37:17.180000+00:00",
+    "side": "sell",
+    "price": 77068.54,
+    "amount": 0.00509492
+  },
+  {
+    "trade_id": "35207245",
+    "exchange": "coinbase",
+    "timestamp": 1777322237199,
+    "iso_time": "2026-04-27T20:37:17.199000+00:00",
+    "side": "buy",
+    "price": 77053.88,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207246",
+    "exchange": "coinbase",
+    "timestamp": 1777322237199,
+    "iso_time": "2026-04-27T20:37:17.199000+00:00",
+    "side": "buy",
+    "price": 77045.2,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207247",
+    "exchange": "coinbase",
+    "timestamp": 1777322237199,
+    "iso_time": "2026-04-27T20:37:17.199000+00:00",
+    "side": "buy",
+    "price": 77038.46,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207248",
+    "exchange": "coinbase",
+    "timestamp": 1777322237263,
+    "iso_time": "2026-04-27T20:37:17.263000+00:00",
+    "side": "buy",
+    "price": 77053.88,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207249",
+    "exchange": "coinbase",
+    "timestamp": 1777322237263,
+    "iso_time": "2026-04-27T20:37:17.263000+00:00",
+    "side": "buy",
+    "price": 77050.27,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207250",
+    "exchange": "coinbase",
+    "timestamp": 1777322237277,
+    "iso_time": "2026-04-27T20:37:17.277000+00:00",
+    "side": "sell",
+    "price": 77066.5,
+    "amount": 0.002048
+  },
+  {
+    "trade_id": "35207251",
+    "exchange": "coinbase",
+    "timestamp": 1777322237279,
+    "iso_time": "2026-04-27T20:37:17.279000+00:00",
+    "side": "sell",
+    "price": 77066.92,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207252",
+    "exchange": "coinbase",
+    "timestamp": 1777322237326,
+    "iso_time": "2026-04-27T20:37:17.326000+00:00",
+    "side": "sell",
+    "price": 77068.54,
+    "amount": 0.00403964
+  },
+  {
+    "trade_id": "35207253",
+    "exchange": "coinbase",
+    "timestamp": 1777322238370,
+    "iso_time": "2026-04-27T20:37:18.370000+00:00",
+    "side": "buy",
+    "price": 77079.83,
+    "amount": 0.024
+  },
+  {
+    "trade_id": "35207254",
+    "exchange": "coinbase",
+    "timestamp": 1777322419946,
+    "iso_time": "2026-04-27T20:40:19.946000+00:00",
+    "side": "buy",
+    "price": 77016.01,
+    "amount": 1.1e-07
+  },
+  {
+    "trade_id": "35207255",
+    "exchange": "coinbase",
+    "timestamp": 1777322760203,
+    "iso_time": "2026-04-27T20:46:00.203000+00:00",
+    "side": "buy",
+    "price": 76975.06,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207256",
+    "exchange": "coinbase",
+    "timestamp": 1777322760203,
+    "iso_time": "2026-04-27T20:46:00.203000+00:00",
+    "side": "buy",
+    "price": 76975.06,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207257",
+    "exchange": "coinbase",
+    "timestamp": 1777322760203,
+    "iso_time": "2026-04-27T20:46:00.203000+00:00",
+    "side": "buy",
+    "price": 76973.06,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207258",
+    "exchange": "coinbase",
+    "timestamp": 1777322760203,
+    "iso_time": "2026-04-27T20:46:00.203000+00:00",
+    "side": "buy",
+    "price": 76965.52,
+    "amount": 0.003
+  },
+  {
+    "trade_id": "35207259",
+    "exchange": "coinbase",
+    "timestamp": 1777322760203,
+    "iso_time": "2026-04-27T20:46:00.203000+00:00",
+    "side": "buy",
+    "price": 76965.51,
+    "amount": 0.002155
+  },
+  {
+    "trade_id": "35207260",
+    "exchange": "coinbase",
+    "timestamp": 1777322760203,
+    "iso_time": "2026-04-27T20:46:00.203000+00:00",
+    "side": "buy",
+    "price": 76965.36,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207261",
+    "exchange": "coinbase",
+    "timestamp": 1777323288588,
+    "iso_time": "2026-04-27T20:54:48.588000+00:00",
+    "side": "buy",
+    "price": 76965.39,
+    "amount": 0.02332148
+  },
+  {
+    "trade_id": "35207262",
+    "exchange": "coinbase",
+    "timestamp": 1777323323617,
+    "iso_time": "2026-04-27T20:55:23.617000+00:00",
+    "side": "buy",
+    "price": 76975.1,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207263",
+    "exchange": "coinbase",
+    "timestamp": 1777323323618,
+    "iso_time": "2026-04-27T20:55:23.618000+00:00",
+    "side": "buy",
+    "price": 76967.41,
+    "amount": 0.02329257
+  },
+  {
+    "trade_id": "35207264",
+    "exchange": "coinbase",
+    "timestamp": 1777323323618,
+    "iso_time": "2026-04-27T20:55:23.618000+00:00",
+    "side": "buy",
+    "price": 76963.07,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207265",
+    "exchange": "coinbase",
+    "timestamp": 1777323323618,
+    "iso_time": "2026-04-27T20:55:23.618000+00:00",
+    "side": "buy",
+    "price": 76963.07,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207266",
+    "exchange": "coinbase",
+    "timestamp": 1777323323618,
+    "iso_time": "2026-04-27T20:55:23.618000+00:00",
+    "side": "buy",
+    "price": 76962.17,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207267",
+    "exchange": "coinbase",
+    "timestamp": 1777323486787,
+    "iso_time": "2026-04-27T20:58:06.787000+00:00",
+    "side": "sell",
+    "price": 77016.23,
+    "amount": 0.01465775
+  },
+  {
+    "trade_id": "35207268",
+    "exchange": "coinbase",
+    "timestamp": 1777323591727,
+    "iso_time": "2026-04-27T20:59:51.727000+00:00",
+    "side": "buy",
+    "price": 76989.92,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207269",
+    "exchange": "coinbase",
+    "timestamp": 1777323711444,
+    "iso_time": "2026-04-27T21:01:51.444000+00:00",
+    "side": "buy",
+    "price": 76941.62,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207270",
+    "exchange": "coinbase",
+    "timestamp": 1777323787543,
+    "iso_time": "2026-04-27T21:03:07.543000+00:00",
+    "side": "buy",
+    "price": 76927.81,
+    "amount": 3e-08
+  },
+  {
+    "trade_id": "35207271",
+    "exchange": "coinbase",
+    "timestamp": 1777323825451,
+    "iso_time": "2026-04-27T21:03:45.451000+00:00",
+    "side": "buy",
+    "price": 76927.27,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207272",
+    "exchange": "coinbase",
+    "timestamp": 1777323825451,
+    "iso_time": "2026-04-27T21:03:45.451000+00:00",
+    "side": "buy",
+    "price": 76923.03,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207273",
+    "exchange": "coinbase",
+    "timestamp": 1777323825451,
+    "iso_time": "2026-04-27T21:03:45.451000+00:00",
+    "side": "buy",
+    "price": 76922.82,
+    "amount": 0.00010039
+  },
+  {
+    "trade_id": "35207274",
+    "exchange": "coinbase",
+    "timestamp": 1777323875633,
+    "iso_time": "2026-04-27T21:04:35.633000+00:00",
+    "side": "buy",
+    "price": 76936.53,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207275",
+    "exchange": "coinbase",
+    "timestamp": 1777323880879,
+    "iso_time": "2026-04-27T21:04:40.879000+00:00",
+    "side": "buy",
+    "price": 76941.4,
+    "amount": 0.00123
+  },
+  {
+    "trade_id": "35207276",
+    "exchange": "coinbase",
+    "timestamp": 1777323911386,
+    "iso_time": "2026-04-27T21:05:11.386000+00:00",
+    "side": "buy",
+    "price": 76923.13,
+    "amount": 0.00137
+  },
+  {
+    "trade_id": "35207277",
+    "exchange": "coinbase",
+    "timestamp": 1777323911386,
+    "iso_time": "2026-04-27T21:05:11.386000+00:00",
+    "side": "buy",
+    "price": 76919.09,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207278",
+    "exchange": "coinbase",
+    "timestamp": 1777323911386,
+    "iso_time": "2026-04-27T21:05:11.386000+00:00",
+    "side": "buy",
+    "price": 76919.08,
+    "amount": 0.0048357
+  },
+  {
+    "trade_id": "35207279",
+    "exchange": "coinbase",
+    "timestamp": 1777323911386,
+    "iso_time": "2026-04-27T21:05:11.386000+00:00",
+    "side": "buy",
+    "price": 76919.08,
+    "amount": 0.01332854
+  },
+  {
+    "trade_id": "35207280",
+    "exchange": "coinbase",
+    "timestamp": 1777323911386,
+    "iso_time": "2026-04-27T21:05:11.386000+00:00",
+    "side": "buy",
+    "price": 76917.79,
+    "amount": 0.02025076
+  },
+  {
+    "trade_id": "35207281",
+    "exchange": "coinbase",
+    "timestamp": 1777323982262,
+    "iso_time": "2026-04-27T21:06:22.262000+00:00",
+    "side": "buy",
+    "price": 76912.69,
+    "amount": 0.00137
+  },
+  {
+    "trade_id": "35207282",
+    "exchange": "coinbase",
+    "timestamp": 1777324203422,
+    "iso_time": "2026-04-27T21:10:03.422000+00:00",
+    "side": "buy",
+    "price": 76925.78,
+    "amount": 0.00018
+  },
+  {
+    "trade_id": "35207283",
+    "exchange": "coinbase",
+    "timestamp": 1777324203482,
+    "iso_time": "2026-04-27T21:10:03.482000+00:00",
+    "side": "buy",
+    "price": 76925.78,
+    "amount": 3e-05
+  },
+  {
+    "trade_id": "35207284",
+    "exchange": "coinbase",
+    "timestamp": 1777324207006,
+    "iso_time": "2026-04-27T21:10:07.006000+00:00",
+    "side": "buy",
+    "price": 76920.48,
+    "amount": 0.0044
+  },
+  {
+    "trade_id": "35207285",
+    "exchange": "coinbase",
+    "timestamp": 1777324325831,
+    "iso_time": "2026-04-27T21:12:05.831000+00:00",
+    "side": "buy",
+    "price": 76873.26,
+    "amount": 0.00553016
+  },
+  {
+    "trade_id": "35207286",
+    "exchange": "coinbase",
+    "timestamp": 1777324398212,
+    "iso_time": "2026-04-27T21:13:18.212000+00:00",
+    "side": "sell",
+    "price": 76862.1,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207287",
+    "exchange": "coinbase",
+    "timestamp": 1777324425036,
+    "iso_time": "2026-04-27T21:13:45.036000+00:00",
+    "side": "buy",
+    "price": 76863.31,
+    "amount": 0.0005
+  },
+  {
+    "trade_id": "35207288",
+    "exchange": "coinbase",
+    "timestamp": 1777324793952,
+    "iso_time": "2026-04-27T21:19:53.952000+00:00",
+    "side": "buy",
+    "price": 76910.99,
+    "amount": 0.02148256
+  },
+  {
+    "trade_id": "35207289",
+    "exchange": "coinbase",
+    "timestamp": 1777324793952,
+    "iso_time": "2026-04-27T21:19:53.952000+00:00",
+    "side": "buy",
+    "price": 76910.43,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207290",
+    "exchange": "coinbase",
+    "timestamp": 1777324793952,
+    "iso_time": "2026-04-27T21:19:53.952000+00:00",
+    "side": "buy",
+    "price": 76910.43,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207291",
+    "exchange": "coinbase",
+    "timestamp": 1777324793952,
+    "iso_time": "2026-04-27T21:19:53.952000+00:00",
+    "side": "buy",
+    "price": 76904.54,
+    "amount": 0.001878
+  },
+  {
+    "trade_id": "35207292",
+    "exchange": "coinbase",
+    "timestamp": 1777324793952,
+    "iso_time": "2026-04-27T21:19:53.952000+00:00",
+    "side": "buy",
+    "price": 76900.43,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207293",
+    "exchange": "coinbase",
+    "timestamp": 1777324793952,
+    "iso_time": "2026-04-27T21:19:53.952000+00:00",
+    "side": "buy",
+    "price": 76899.88,
+    "amount": 0.0040573
+  },
+  {
+    "trade_id": "35207294",
+    "exchange": "coinbase",
+    "timestamp": 1777324793954,
+    "iso_time": "2026-04-27T21:19:53.954000+00:00",
+    "side": "buy",
+    "price": 76911.16,
+    "amount": 0.0219033
+  },
+  {
+    "trade_id": "35207295",
+    "exchange": "coinbase",
+    "timestamp": 1777324793956,
+    "iso_time": "2026-04-27T21:19:53.956000+00:00",
+    "side": "buy",
+    "price": 76892.33,
+    "amount": 0.04572909
+  },
+  {
+    "trade_id": "35207296",
+    "exchange": "coinbase",
+    "timestamp": 1777325091422,
+    "iso_time": "2026-04-27T21:24:51.422000+00:00",
+    "side": "buy",
+    "price": 76888.01,
+    "amount": 0.02173861
+  },
+  {
+    "trade_id": "35207297",
+    "exchange": "coinbase",
+    "timestamp": 1777325091423,
+    "iso_time": "2026-04-27T21:24:51.423000+00:00",
+    "side": "buy",
+    "price": 76879.12,
+    "amount": 0.001797
+  },
+  {
+    "trade_id": "35207298",
+    "exchange": "coinbase",
+    "timestamp": 1777325091423,
+    "iso_time": "2026-04-27T21:24:51.423000+00:00",
+    "side": "buy",
+    "price": 76878.48,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207299",
+    "exchange": "coinbase",
+    "timestamp": 1777325091423,
+    "iso_time": "2026-04-27T21:24:51.423000+00:00",
+    "side": "buy",
+    "price": 76878.48,
+    "amount": 0.00262991
+  },
+  {
+    "trade_id": "35207300",
+    "exchange": "coinbase",
+    "timestamp": 1777325091434,
+    "iso_time": "2026-04-27T21:24:51.434000+00:00",
+    "side": "buy",
+    "price": 76879.12,
+    "amount": 0.01539149
+  },
+  {
+    "trade_id": "35207301",
+    "exchange": "coinbase",
+    "timestamp": 1777325091450,
+    "iso_time": "2026-04-27T21:24:51.450000+00:00",
+    "side": "buy",
+    "price": 76879.12,
+    "amount": 0.00603645
+  },
+  {
+    "trade_id": "35207302",
+    "exchange": "coinbase",
+    "timestamp": 1777325091453,
+    "iso_time": "2026-04-27T21:24:51.453000+00:00",
+    "side": "buy",
+    "price": 76879.12,
+    "amount": 0.00031067
+  },
+  {
+    "trade_id": "35207303",
+    "exchange": "coinbase",
+    "timestamp": 1777325178521,
+    "iso_time": "2026-04-27T21:26:18.521000+00:00",
+    "side": "sell",
+    "price": 76899.22,
+    "amount": 0.0081
+  },
+  {
+    "trade_id": "35207304",
+    "exchange": "coinbase",
+    "timestamp": 1777325855019,
+    "iso_time": "2026-04-27T21:37:35.019000+00:00",
+    "side": "buy",
+    "price": 76985.99,
+    "amount": 0.01236749
+  },
+  {
+    "trade_id": "35207305",
+    "exchange": "coinbase",
+    "timestamp": 1777325855019,
+    "iso_time": "2026-04-27T21:37:35.019000+00:00",
+    "side": "buy",
+    "price": 76985.99,
+    "amount": 0.01163251
+  },
+  {
+    "trade_id": "35207306",
+    "exchange": "coinbase",
+    "timestamp": 1777326042603,
+    "iso_time": "2026-04-27T21:40:42.603000+00:00",
+    "side": "buy",
+    "price": 76959.37,
+    "amount": 0.024
+  },
+  {
+    "trade_id": "35207307",
+    "exchange": "coinbase",
+    "timestamp": 1777326083250,
+    "iso_time": "2026-04-27T21:41:23.250000+00:00",
+    "side": "sell",
+    "price": 76976.73,
+    "amount": 1.273e-05
+  },
+  {
+    "trade_id": "35207308",
+    "exchange": "coinbase",
+    "timestamp": 1777326085747,
+    "iso_time": "2026-04-27T21:41:25.747000+00:00",
+    "side": "buy",
+    "price": 76946.19,
+    "amount": 1.273e-05
+  },
+  {
+    "trade_id": "35207309",
+    "exchange": "coinbase",
+    "timestamp": 1777326168633,
+    "iso_time": "2026-04-27T21:42:48.633000+00:00",
+    "side": "sell",
+    "price": 76980.06,
+    "amount": 1.273e-05
+  },
+  {
+    "trade_id": "35207310",
+    "exchange": "coinbase",
+    "timestamp": 1777326171290,
+    "iso_time": "2026-04-27T21:42:51.290000+00:00",
+    "side": "buy",
+    "price": 76949.47,
+    "amount": 1.273e-05
+  },
+  {
+    "trade_id": "35207311",
+    "exchange": "coinbase",
+    "timestamp": 1777326252323,
+    "iso_time": "2026-04-27T21:44:12.323000+00:00",
+    "side": "sell",
+    "price": 76954.88,
+    "amount": 0.00405449
+  },
+  {
+    "trade_id": "35207312",
+    "exchange": "coinbase",
+    "timestamp": 1777326252323,
+    "iso_time": "2026-04-27T21:44:12.323000+00:00",
+    "side": "sell",
+    "price": 76956.83,
+    "amount": 0.01194
+  },
+  {
+    "trade_id": "35207313",
+    "exchange": "coinbase",
+    "timestamp": 1777326252323,
+    "iso_time": "2026-04-27T21:44:12.323000+00:00",
+    "side": "sell",
+    "price": 76956.84,
+    "amount": 0.00215921
+  },
+  {
+    "trade_id": "35207314",
+    "exchange": "coinbase",
+    "timestamp": 1777326517956,
+    "iso_time": "2026-04-27T21:48:37.956000+00:00",
+    "side": "sell",
+    "price": 76871.71,
+    "amount": 0.00406014
+  },
+  {
+    "trade_id": "35207315",
+    "exchange": "coinbase",
+    "timestamp": 1777326584558,
+    "iso_time": "2026-04-27T21:49:44.558000+00:00",
+    "side": "sell",
+    "price": 76907.15,
+    "amount": 0.00520375
+  },
+  {
+    "trade_id": "35207316",
+    "exchange": "coinbase",
+    "timestamp": 1777326584558,
+    "iso_time": "2026-04-27T21:49:44.558000+00:00",
+    "side": "sell",
+    "price": 76907.17,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207317",
+    "exchange": "coinbase",
+    "timestamp": 1777326584558,
+    "iso_time": "2026-04-27T21:49:44.558000+00:00",
+    "side": "sell",
+    "price": 76907.18,
+    "amount": 0.02548868
+  },
+  {
+    "trade_id": "35207318",
+    "exchange": "coinbase",
+    "timestamp": 1777326584558,
+    "iso_time": "2026-04-27T21:49:44.558000+00:00",
+    "side": "sell",
+    "price": 76907.2,
+    "amount": 0.00405896
+  },
+  {
+    "trade_id": "35207319",
+    "exchange": "coinbase",
+    "timestamp": 1777326584559,
+    "iso_time": "2026-04-27T21:49:44.559000+00:00",
+    "side": "sell",
+    "price": 76913.7,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207320",
+    "exchange": "coinbase",
+    "timestamp": 1777326584559,
+    "iso_time": "2026-04-27T21:49:44.559000+00:00",
+    "side": "sell",
+    "price": 76913.7,
+    "amount": 0.02780132
+  },
+  {
+    "trade_id": "35207321",
+    "exchange": "coinbase",
+    "timestamp": 1777326584559,
+    "iso_time": "2026-04-27T21:49:44.559000+00:00",
+    "side": "sell",
+    "price": 76913.7,
+    "amount": 0.01219868
+  },
+  {
+    "trade_id": "35207322",
+    "exchange": "coinbase",
+    "timestamp": 1777326584559,
+    "iso_time": "2026-04-27T21:49:44.559000+00:00",
+    "side": "sell",
+    "price": 76915.38,
+    "amount": 0.00405896
+  },
+  {
+    "trade_id": "35207323",
+    "exchange": "coinbase",
+    "timestamp": 1777326605055,
+    "iso_time": "2026-04-27T21:50:05.055000+00:00",
+    "side": "buy",
+    "price": 76933.74,
+    "amount": 0.024
+  },
+  {
+    "trade_id": "35207324",
+    "exchange": "coinbase",
+    "timestamp": 1777326656127,
+    "iso_time": "2026-04-27T21:50:56.127000+00:00",
+    "side": "sell",
+    "price": 76930.44,
+    "amount": 0.00405676
+  },
+  {
+    "trade_id": "35207325",
+    "exchange": "coinbase",
+    "timestamp": 1777326656128,
+    "iso_time": "2026-04-27T21:50:56.128000+00:00",
+    "side": "sell",
+    "price": 76933.75,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207326",
+    "exchange": "coinbase",
+    "timestamp": 1777326656129,
+    "iso_time": "2026-04-27T21:50:56.129000+00:00",
+    "side": "sell",
+    "price": 76939.63,
+    "amount": 0.00520375
+  },
+  {
+    "trade_id": "35207327",
+    "exchange": "coinbase",
+    "timestamp": 1777326656129,
+    "iso_time": "2026-04-27T21:50:56.129000+00:00",
+    "side": "sell",
+    "price": 76945.04,
+    "amount": 0.02608145
+  },
+  {
+    "trade_id": "35207328",
+    "exchange": "coinbase",
+    "timestamp": 1777326661528,
+    "iso_time": "2026-04-27T21:51:01.528000+00:00",
+    "side": "buy",
+    "price": 76968.93,
+    "amount": 0.024
+  },
+  {
+    "trade_id": "35207329",
+    "exchange": "coinbase",
+    "timestamp": 1777326661619,
+    "iso_time": "2026-04-27T21:51:01.619000+00:00",
+    "side": "buy",
+    "price": 76965.15,
+    "amount": 0.0134053
+  },
+  {
+    "trade_id": "35207330",
+    "exchange": "coinbase",
+    "timestamp": 1777326662217,
+    "iso_time": "2026-04-27T21:51:02.217000+00:00",
+    "side": "buy",
+    "price": 76963.44,
+    "amount": 0.02355945
+  },
+  {
+    "trade_id": "35207331",
+    "exchange": "coinbase",
+    "timestamp": 1777326795692,
+    "iso_time": "2026-04-27T21:53:15.692000+00:00",
+    "side": "buy",
+    "price": 76931.54,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207332",
+    "exchange": "coinbase",
+    "timestamp": 1777326795692,
+    "iso_time": "2026-04-27T21:53:15.692000+00:00",
+    "side": "buy",
+    "price": 76930.34,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207333",
+    "exchange": "coinbase",
+    "timestamp": 1777326796806,
+    "iso_time": "2026-04-27T21:53:16.806000+00:00",
+    "side": "sell",
+    "price": 76905.81,
+    "amount": 0.02086169
+  },
+  {
+    "trade_id": "35207334",
+    "exchange": "coinbase",
+    "timestamp": 1777326796806,
+    "iso_time": "2026-04-27T21:53:16.806000+00:00",
+    "side": "sell",
+    "price": 76905.82,
+    "amount": 0.00405759
+  },
+  {
+    "trade_id": "35207335",
+    "exchange": "coinbase",
+    "timestamp": 1777327010695,
+    "iso_time": "2026-04-27T21:56:50.695000+00:00",
+    "side": "buy",
+    "price": 76835.99,
+    "amount": 1.1e-07
+  },
+  {
+    "trade_id": "35207336",
+    "exchange": "coinbase",
+    "timestamp": 1777327200731,
+    "iso_time": "2026-04-27T22:00:00.731000+00:00",
+    "side": "buy",
+    "price": 76834.93,
+    "amount": 0.00141
+  },
+  {
+    "trade_id": "35207337",
+    "exchange": "coinbase",
+    "timestamp": 1777327200858,
+    "iso_time": "2026-04-27T22:00:00.858000+00:00",
+    "side": "buy",
+    "price": 76809.11,
+    "amount": 0.0014
+  },
+  {
+    "trade_id": "35207338",
+    "exchange": "coinbase",
+    "timestamp": 1777327200859,
+    "iso_time": "2026-04-27T22:00:00.859000+00:00",
+    "side": "buy",
+    "price": 76809.11,
+    "amount": 1e-05
+  },
+  {
+    "trade_id": "35207339",
+    "exchange": "coinbase",
+    "timestamp": 1777327200859,
+    "iso_time": "2026-04-27T22:00:00.859000+00:00",
+    "side": "buy",
+    "price": 76809.09,
+    "amount": 0.00138999
+  },
+  {
+    "trade_id": "35207340",
+    "exchange": "coinbase",
+    "timestamp": 1777327223586,
+    "iso_time": "2026-04-27T22:00:23.586000+00:00",
+    "side": "buy",
+    "price": 76782.25,
+    "amount": 0.012128
+  },
+  {
+    "trade_id": "35207341",
+    "exchange": "coinbase",
+    "timestamp": 1777327228964,
+    "iso_time": "2026-04-27T22:00:28.964000+00:00",
+    "side": "sell",
+    "price": 76799.77,
+    "amount": 0.0052072
+  },
+  {
+    "trade_id": "35207342",
+    "exchange": "coinbase",
+    "timestamp": 1777327228964,
+    "iso_time": "2026-04-27T22:00:28.964000+00:00",
+    "side": "sell",
+    "price": 76799.78,
+    "amount": 8.495e-05
+  },
+  {
+    "trade_id": "35207343",
+    "exchange": "coinbase",
+    "timestamp": 1777327228964,
+    "iso_time": "2026-04-27T22:00:28.964000+00:00",
+    "side": "sell",
+    "price": 76799.78,
+    "amount": 0.02379505
+  },
+  {
+    "trade_id": "35207344",
+    "exchange": "coinbase",
+    "timestamp": 1777327228964,
+    "iso_time": "2026-04-27T22:00:28.964000+00:00",
+    "side": "sell",
+    "price": 76799.79,
+    "amount": 0.02032286
+  },
+  {
+    "trade_id": "35207345",
+    "exchange": "coinbase",
+    "timestamp": 1777327228964,
+    "iso_time": "2026-04-27T22:00:28.964000+00:00",
+    "side": "sell",
+    "price": 76799.79,
+    "amount": 0.00712612
+  },
+  {
+    "trade_id": "35207346",
+    "exchange": "coinbase",
+    "timestamp": 1777327228964,
+    "iso_time": "2026-04-27T22:00:28.964000+00:00",
+    "side": "sell",
+    "price": 76799.79,
+    "amount": 0.01255102
+  },
+  {
+    "trade_id": "35207347",
+    "exchange": "coinbase",
+    "timestamp": 1777327228964,
+    "iso_time": "2026-04-27T22:00:28.964000+00:00",
+    "side": "sell",
+    "price": 76799.79,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207348",
+    "exchange": "coinbase",
+    "timestamp": 1777327228970,
+    "iso_time": "2026-04-27T22:00:28.970000+00:00",
+    "side": "sell",
+    "price": 76799.78,
+    "amount": 0.00272975
+  },
+  {
+    "trade_id": "35207349",
+    "exchange": "coinbase",
+    "timestamp": 1777327228970,
+    "iso_time": "2026-04-27T22:00:28.970000+00:00",
+    "side": "sell",
+    "price": 76799.78,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207350",
+    "exchange": "coinbase",
+    "timestamp": 1777327229063,
+    "iso_time": "2026-04-27T22:00:29.063000+00:00",
+    "side": "sell",
+    "price": 76808.25,
+    "amount": 0.0072243
+  },
+  {
+    "trade_id": "35207351",
+    "exchange": "coinbase",
+    "timestamp": 1777327229064,
+    "iso_time": "2026-04-27T22:00:29.064000+00:00",
+    "side": "sell",
+    "price": 76808.25,
+    "amount": 0.02100962
+  },
+  {
+    "trade_id": "35207352",
+    "exchange": "coinbase",
+    "timestamp": 1777327229068,
+    "iso_time": "2026-04-27T22:00:29.068000+00:00",
+    "side": "sell",
+    "price": 76808.25,
+    "amount": 0.00095472
+  },
+  {
+    "trade_id": "35207353",
+    "exchange": "coinbase",
+    "timestamp": 1777327229068,
+    "iso_time": "2026-04-27T22:00:29.068000+00:00",
+    "side": "sell",
+    "price": 76808.25,
+    "amount": 0.01703905
+  },
+  {
+    "trade_id": "35207354",
+    "exchange": "coinbase",
+    "timestamp": 1777327229068,
+    "iso_time": "2026-04-27T22:00:29.068000+00:00",
+    "side": "sell",
+    "price": 76808.3,
+    "amount": 0.02607113
+  },
+  {
+    "trade_id": "35207355",
+    "exchange": "coinbase",
+    "timestamp": 1777327229068,
+    "iso_time": "2026-04-27T22:00:29.068000+00:00",
+    "side": "sell",
+    "price": 76808.86,
+    "amount": 0.00247
+  },
+  {
+    "trade_id": "35207356",
+    "exchange": "coinbase",
+    "timestamp": 1777327229079,
+    "iso_time": "2026-04-27T22:00:29.079000+00:00",
+    "side": "buy",
+    "price": 76812.7,
+    "amount": 0.0005
+  },
+  {
+    "trade_id": "35207357",
+    "exchange": "coinbase",
+    "timestamp": 1777327229079,
+    "iso_time": "2026-04-27T22:00:29.079000+00:00",
+    "side": "buy",
+    "price": 76812.14,
+    "amount": 0.0005
+  },
+  {
+    "trade_id": "35207358",
+    "exchange": "coinbase",
+    "timestamp": 1777327229079,
+    "iso_time": "2026-04-27T22:00:29.079000+00:00",
+    "side": "buy",
+    "price": 76808.85,
+    "amount": 0.00141
+  },
+  {
+    "trade_id": "35207359",
+    "exchange": "coinbase",
+    "timestamp": 1777327229084,
+    "iso_time": "2026-04-27T22:00:29.084000+00:00",
+    "side": "sell",
+    "price": 76818.92,
+    "amount": 0.001591
+  },
+  {
+    "trade_id": "35207360",
+    "exchange": "coinbase",
+    "timestamp": 1777327229084,
+    "iso_time": "2026-04-27T22:00:29.084000+00:00",
+    "side": "sell",
+    "price": 76818.93,
+    "amount": 0.01280627
+  },
+  {
+    "trade_id": "35207361",
+    "exchange": "coinbase",
+    "timestamp": 1777327229084,
+    "iso_time": "2026-04-27T22:00:29.084000+00:00",
+    "side": "sell",
+    "price": 76818.93,
+    "amount": 0.00100755
+  },
+  {
+    "trade_id": "35207362",
+    "exchange": "coinbase",
+    "timestamp": 1777327229084,
+    "iso_time": "2026-04-27T22:00:29.084000+00:00",
+    "side": "sell",
+    "price": 76818.93,
+    "amount": 0.01443737
+  },
+  {
+    "trade_id": "35207363",
+    "exchange": "coinbase",
+    "timestamp": 1777327229084,
+    "iso_time": "2026-04-27T22:00:29.084000+00:00",
+    "side": "sell",
+    "price": 76818.39,
+    "amount": 0.0005
+  },
+  {
+    "trade_id": "35207364",
+    "exchange": "coinbase",
+    "timestamp": 1777327229084,
+    "iso_time": "2026-04-27T22:00:29.084000+00:00",
+    "side": "sell",
+    "price": 76818.93,
+    "amount": 0.00256508
+  },
+  {
+    "trade_id": "35207365",
+    "exchange": "coinbase",
+    "timestamp": 1777327229085,
+    "iso_time": "2026-04-27T22:00:29.085000+00:00",
+    "side": "sell",
+    "price": 76818.93,
+    "amount": 0.00189188
+  },
+  {
+    "trade_id": "35207366",
+    "exchange": "coinbase",
+    "timestamp": 1777327229103,
+    "iso_time": "2026-04-27T22:00:29.103000+00:00",
+    "side": "sell",
+    "price": 76818.93,
+    "amount": 0.00758147
+  },
+  {
+    "trade_id": "35207367",
+    "exchange": "coinbase",
+    "timestamp": 1777327230185,
+    "iso_time": "2026-04-27T22:00:30.185000+00:00",
+    "side": "buy",
+    "price": 76859.98,
+    "amount": 0.00141
+  },
+  {
+    "trade_id": "35207368",
+    "exchange": "coinbase",
+    "timestamp": 1777327230286,
+    "iso_time": "2026-04-27T22:00:30.286000+00:00",
+    "side": "buy",
+    "price": 76859.53,
+    "amount": 0.00141
+  },
+  {
+    "trade_id": "35207369",
+    "exchange": "coinbase",
+    "timestamp": 1777327249662,
+    "iso_time": "2026-04-27T22:00:49.662000+00:00",
+    "side": "buy",
+    "price": 76825.07,
+    "amount": 0.00653
+  },
+  {
+    "trade_id": "35207370",
+    "exchange": "coinbase",
+    "timestamp": 1777327249668,
+    "iso_time": "2026-04-27T22:00:49.668000+00:00",
+    "side": "buy",
+    "price": 76823.05,
+    "amount": 0.01834
+  },
+  {
+    "trade_id": "35207371",
+    "exchange": "coinbase",
+    "timestamp": 1777327249674,
+    "iso_time": "2026-04-27T22:00:49.674000+00:00",
+    "side": "buy",
+    "price": 76824.4,
+    "amount": 0.00141
+  },
+  {
+    "trade_id": "35207372",
+    "exchange": "coinbase",
+    "timestamp": 1777327249762,
+    "iso_time": "2026-04-27T22:00:49.762000+00:00",
+    "side": "buy",
+    "price": 76818.62,
+    "amount": 0.00141
+  },
+  {
+    "trade_id": "35207373",
+    "exchange": "coinbase",
+    "timestamp": 1777327249762,
+    "iso_time": "2026-04-27T22:00:49.762000+00:00",
+    "side": "buy",
+    "price": 76815.18,
+    "amount": 0.01269445
+  },
+  {
+    "trade_id": "35207374",
+    "exchange": "coinbase",
+    "timestamp": 1777327249762,
+    "iso_time": "2026-04-27T22:00:49.762000+00:00",
+    "side": "buy",
+    "price": 76815.18,
+    "amount": 0.02225704
+  },
+  {
+    "trade_id": "35207375",
+    "exchange": "coinbase",
+    "timestamp": 1777327249762,
+    "iso_time": "2026-04-27T22:00:49.762000+00:00",
+    "side": "buy",
+    "price": 76814.09,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "35207376",
+    "exchange": "coinbase",
+    "timestamp": 1777327249762,
+    "iso_time": "2026-04-27T22:00:49.762000+00:00",
+    "side": "buy",
+    "price": 76814.02,
+    "amount": 0.00223237
+  },
+  {
+    "trade_id": "35207377",
+    "exchange": "coinbase",
+    "timestamp": 1777327249795,
+    "iso_time": "2026-04-27T22:00:49.795000+00:00",
+    "side": "buy",
+    "price": 76811.19,
+    "amount": 0.00046772
+  },
+  {
+    "trade_id": "35207378",
+    "exchange": "coinbase",
+    "timestamp": 1777327249798,
+    "iso_time": "2026-04-27T22:00:49.798000+00:00",
+    "side": "buy",
+    "price": 76811.19,
+    "amount": 0.00047455
+  },
+  {
+    "trade_id": "35207379",
+    "exchange": "coinbase",
+    "timestamp": 1777327249800,
+    "iso_time": "2026-04-27T22:00:49.800000+00:00",
+    "side": "buy",
+    "price": 76811.19,
+    "amount": 1.302e-05
+  },
+  {
+    "trade_id": "35207380",
+    "exchange": "coinbase",
+    "timestamp": 1777327444375,
+    "iso_time": "2026-04-27T22:04:04.375000+00:00",
+    "side": "sell",
+    "price": 76862.54,
+    "amount": 0.001621
+  },
+  {
+    "trade_id": "35207381",
+    "exchange": "coinbase",
+    "timestamp": 1777327444375,
+    "iso_time": "2026-04-27T22:04:04.375000+00:00",
+    "side": "sell",
+    "price": 76863.55,
+    "amount": 0.01255766
+  },
+  {
+    "trade_id": "35207382",
+    "exchange": "coinbase",
+    "timestamp": 1777327444375,
+    "iso_time": "2026-04-27T22:04:04.375000+00:00",
+    "side": "sell",
+    "price": 76863.56,
+    "amount": 0.01131666
+  },
+  {
+    "trade_id": "35207383",
+    "exchange": "coinbase",
+    "timestamp": 1777327527443,
+    "iso_time": "2026-04-27T22:05:27.443000+00:00",
+    "side": "buy",
+    "price": 76831.28,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207384",
+    "exchange": "coinbase",
+    "timestamp": 1777327527497,
+    "iso_time": "2026-04-27T22:05:27.497000+00:00",
+    "side": "buy",
+    "price": 76831.01,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207385",
+    "exchange": "coinbase",
+    "timestamp": 1777327561597,
+    "iso_time": "2026-04-27T22:06:01.597000+00:00",
+    "side": "sell",
+    "price": 76856.39,
+    "amount": 0.00613936
+  },
+  {
+    "trade_id": "35207386",
+    "exchange": "coinbase",
+    "timestamp": 1777327561597,
+    "iso_time": "2026-04-27T22:06:01.597000+00:00",
+    "side": "sell",
+    "price": 76856.9,
+    "amount": 0.00520634
+  },
+  {
+    "trade_id": "35207387",
+    "exchange": "coinbase",
+    "timestamp": 1777327561597,
+    "iso_time": "2026-04-27T22:06:01.597000+00:00",
+    "side": "sell",
+    "price": 76856.91,
+    "amount": 0.00507734
+  },
+  {
+    "trade_id": "35207388",
+    "exchange": "coinbase",
+    "timestamp": 1777327561598,
+    "iso_time": "2026-04-27T22:06:01.598000+00:00",
+    "side": "sell",
+    "price": 76859.69,
+    "amount": 0.01570952
+  },
+  {
+    "trade_id": "35207389",
+    "exchange": "coinbase",
+    "timestamp": 1777327561598,
+    "iso_time": "2026-04-27T22:06:01.598000+00:00",
+    "side": "sell",
+    "price": 76859.7,
+    "amount": 0.02631411
+  },
+  {
+    "trade_id": "35207390",
+    "exchange": "coinbase",
+    "timestamp": 1777327561598,
+    "iso_time": "2026-04-27T22:06:01.598000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.01194
+  },
+  {
+    "trade_id": "35207391",
+    "exchange": "coinbase",
+    "timestamp": 1777327561598,
+    "iso_time": "2026-04-27T22:06:01.598000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.02235349
+  },
+  {
+    "trade_id": "35207392",
+    "exchange": "coinbase",
+    "timestamp": 1777327561598,
+    "iso_time": "2026-04-27T22:06:01.598000+00:00",
+    "side": "sell",
+    "price": 76863.12,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "35207393",
+    "exchange": "coinbase",
+    "timestamp": 1777327561598,
+    "iso_time": "2026-04-27T22:06:01.598000+00:00",
+    "side": "sell",
+    "price": 76863.12,
+    "amount": 0.00271388
+  },
+  {
+    "trade_id": "35207394",
+    "exchange": "coinbase",
+    "timestamp": 1777327561623,
+    "iso_time": "2026-04-27T22:06:01.623000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00193899
+  },
+  {
+    "trade_id": "35207395",
+    "exchange": "coinbase",
+    "timestamp": 1777327561626,
+    "iso_time": "2026-04-27T22:06:01.626000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00762427
+  },
+  {
+    "trade_id": "35207396",
+    "exchange": "coinbase",
+    "timestamp": 1777327561628,
+    "iso_time": "2026-04-27T22:06:01.628000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00348575
+  },
+  {
+    "trade_id": "35207397",
+    "exchange": "coinbase",
+    "timestamp": 1777327561630,
+    "iso_time": "2026-04-27T22:06:01.630000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00769871
+  },
+  {
+    "trade_id": "35207398",
+    "exchange": "coinbase",
+    "timestamp": 1777327561701,
+    "iso_time": "2026-04-27T22:06:01.701000+00:00",
+    "side": "sell",
+    "price": 76863.12,
+    "amount": 0.00365765
+  },
+  {
+    "trade_id": "35207399",
+    "exchange": "coinbase",
+    "timestamp": 1777327561751,
+    "iso_time": "2026-04-27T22:06:01.751000+00:00",
+    "side": "buy",
+    "price": 76867.44,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207400",
+    "exchange": "coinbase",
+    "timestamp": 1777327561755,
+    "iso_time": "2026-04-27T22:06:01.755000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00338898
+  },
+  {
+    "trade_id": "35207401",
+    "exchange": "coinbase",
+    "timestamp": 1777327561760,
+    "iso_time": "2026-04-27T22:06:01.760000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00180632
+  },
+  {
+    "trade_id": "35207402",
+    "exchange": "coinbase",
+    "timestamp": 1777327561761,
+    "iso_time": "2026-04-27T22:06:01.761000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00270947
+  },
+  {
+    "trade_id": "35207403",
+    "exchange": "coinbase",
+    "timestamp": 1777327561763,
+    "iso_time": "2026-04-27T22:06:01.763000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.009597
+  },
+  {
+    "trade_id": "35207404",
+    "exchange": "coinbase",
+    "timestamp": 1777327561792,
+    "iso_time": "2026-04-27T22:06:01.792000+00:00",
+    "side": "sell",
+    "price": 76863.11,
+    "amount": 0.00430923
+  },
+  {
+    "trade_id": "35207405",
+    "exchange": "coinbase",
+    "timestamp": 1777327561851,
+    "iso_time": "2026-04-27T22:06:01.851000+00:00",
+    "side": "buy",
+    "price": 76900.34,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207406",
+    "exchange": "coinbase",
+    "timestamp": 1777327561851,
+    "iso_time": "2026-04-27T22:06:01.851000+00:00",
+    "side": "buy",
+    "price": 76900.33,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207407",
+    "exchange": "coinbase",
+    "timestamp": 1777327561851,
+    "iso_time": "2026-04-27T22:06:01.851000+00:00",
+    "side": "buy",
+    "price": 76890.94,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207408",
+    "exchange": "coinbase",
+    "timestamp": 1777327562526,
+    "iso_time": "2026-04-27T22:06:02.526000+00:00",
+    "side": "buy",
+    "price": 76880.56,
+    "amount": 0.024
+  },
+  {
+    "trade_id": "35207409",
+    "exchange": "coinbase",
+    "timestamp": 1777327576464,
+    "iso_time": "2026-04-27T22:06:16.464000+00:00",
+    "side": "buy",
+    "price": 76846.62,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207410",
+    "exchange": "coinbase",
+    "timestamp": 1777327632731,
+    "iso_time": "2026-04-27T22:07:12.731000+00:00",
+    "side": "buy",
+    "price": 76900.07,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207411",
+    "exchange": "coinbase",
+    "timestamp": 1777327641831,
+    "iso_time": "2026-04-27T22:07:21.831000+00:00",
+    "side": "buy",
+    "price": 76901.95,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207412",
+    "exchange": "coinbase",
+    "timestamp": 1777327642177,
+    "iso_time": "2026-04-27T22:07:22.177000+00:00",
+    "side": "buy",
+    "price": 76899.03,
+    "amount": 0.00128
+  },
+  {
+    "trade_id": "35207413",
+    "exchange": "coinbase",
+    "timestamp": 1777327655330,
+    "iso_time": "2026-04-27T22:07:35.330000+00:00",
+    "side": "buy",
+    "price": 76906.59,
+    "amount": 0.0005
+  },
+  {
+    "trade_id": "35207414",
+    "exchange": "coinbase",
+    "timestamp": 1777327659071,
+    "iso_time": "2026-04-27T22:07:39.071000+00:00",
+    "side": "sell",
+    "price": 76906.6,
+    "amount": 0.001682
+  },
+  {
+    "trade_id": "35207415",
+    "exchange": "coinbase",
+    "timestamp": 1777327659073,
+    "iso_time": "2026-04-27T22:07:39.073000+00:00",
+    "side": "sell",
+    "price": 76912.99,
+    "amount": 0.00377079
+  },
+  {
+    "trade_id": "35207416",
+    "exchange": "coinbase",
+    "timestamp": 1777327659073,
+    "iso_time": "2026-04-27T22:07:39.073000+00:00",
+    "side": "sell",
+    "price": 76912.99,
+    "amount": 0.00143488
+  },
+  {
+    "trade_id": "35207417",
+    "exchange": "coinbase",
+    "timestamp": 1777327659087,
+    "iso_time": "2026-04-27T22:07:39.087000+00:00",
+    "side": "sell",
+    "price": 76912.73,
+    "amount": 0.001691
+  }
+]

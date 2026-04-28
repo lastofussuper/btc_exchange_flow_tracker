@@ -1,0 +1,1802 @@
+[
+  {
+    "trade_id": "3945170063",
+    "exchange": "binance",
+    "timestamp": 1777241362182,
+    "iso_time": "2026-04-26T22:09:22.182000+00:00",
+    "side": "sell",
+    "price": 78573.17,
+    "amount": 0.012
+  },
+  {
+    "trade_id": "3945170064",
+    "exchange": "binance",
+    "timestamp": 1777241362249,
+    "iso_time": "2026-04-26T22:09:22.249000+00:00",
+    "side": "buy",
+    "price": 78573.18,
+    "amount": 0.07857
+  },
+  {
+    "trade_id": "3945170065",
+    "exchange": "binance",
+    "timestamp": 1777241362300,
+    "iso_time": "2026-04-26T22:09:22.300000+00:00",
+    "side": "buy",
+    "price": 78573.18,
+    "amount": 0.01981
+  },
+  {
+    "trade_id": "3945170066",
+    "exchange": "binance",
+    "timestamp": 1777241362306,
+    "iso_time": "2026-04-26T22:09:22.306000+00:00",
+    "side": "buy",
+    "price": 78573.18,
+    "amount": 0.0157
+  },
+  {
+    "trade_id": "3945170067",
+    "exchange": "binance",
+    "timestamp": 1777241362614,
+    "iso_time": "2026-04-26T22:09:22.614000+00:00",
+    "side": "sell",
+    "price": 78573.17,
+    "amount": 0.01001
+  },
+  {
+    "trade_id": "3945170068",
+    "exchange": "binance",
+    "timestamp": 1777241363138,
+    "iso_time": "2026-04-26T22:09:23.138000+00:00",
+    "side": "sell",
+    "price": 78573.17,
+    "amount": 0.10775
+  },
+  {
+    "trade_id": "3945170069",
+    "exchange": "binance",
+    "timestamp": 1777241363603,
+    "iso_time": "2026-04-26T22:09:23.603000+00:00",
+    "side": "buy",
+    "price": 78573.18,
+    "amount": 0.00015
+  },
+  {
+    "trade_id": "3945170070",
+    "exchange": "binance",
+    "timestamp": 1777241365602,
+    "iso_time": "2026-04-26T22:09:25.602000+00:00",
+    "side": "buy",
+    "price": 78573.18,
+    "amount": 0.00101
+  },
+  {
+    "trade_id": "3945170071",
+    "exchange": "binance",
+    "timestamp": 1777241365964,
+    "iso_time": "2026-04-26T22:09:25.964000+00:00",
+    "side": "sell",
+    "price": 78573.17,
+    "amount": 0.01946
+  },
+  {
+    "trade_id": "3945170072",
+    "exchange": "binance",
+    "timestamp": 1777241365964,
+    "iso_time": "2026-04-26T22:09:25.964000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170073",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78572.19,
+    "amount": 0.00133
+  },
+  {
+    "trade_id": "3945170074",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78572.18,
+    "amount": 0.00042
+  },
+  {
+    "trade_id": "3945170075",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78571.77,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170076",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78570.98,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170077",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78570.22,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170078",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78569.86,
+    "amount": 0.00059
+  },
+  {
+    "trade_id": "3945170079",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78567.89,
+    "amount": 0.00019
+  },
+  {
+    "trade_id": "3945170080",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78567.88,
+    "amount": 0.0007
+  },
+  {
+    "trade_id": "3945170081",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78567.43,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170082",
+    "exchange": "binance",
+    "timestamp": 1777241365970,
+    "iso_time": "2026-04-26T22:09:25.970000+00:00",
+    "side": "sell",
+    "price": 78567.02,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170083",
+    "exchange": "binance",
+    "timestamp": 1777241366606,
+    "iso_time": "2026-04-26T22:09:26.606000+00:00",
+    "side": "buy",
+    "price": 78567.02,
+    "amount": 0.02008
+  },
+  {
+    "trade_id": "3945170084",
+    "exchange": "binance",
+    "timestamp": 1777241367690,
+    "iso_time": "2026-04-26T22:09:27.690000+00:00",
+    "side": "buy",
+    "price": 78567.02,
+    "amount": 0.03953
+  },
+  {
+    "trade_id": "3945170085",
+    "exchange": "binance",
+    "timestamp": 1777241368843,
+    "iso_time": "2026-04-26T22:09:28.843000+00:00",
+    "side": "buy",
+    "price": 78567.02,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170086",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78567.01,
+    "amount": 0.10352
+  },
+  {
+    "trade_id": "3945170087",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78567.0,
+    "amount": 0.00039
+  },
+  {
+    "trade_id": "3945170088",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78566.33,
+    "amount": 0.00018
+  },
+  {
+    "trade_id": "3945170089",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78566.0,
+    "amount": 0.0004
+  },
+  {
+    "trade_id": "3945170090",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78564.74,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170091",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78564.42,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170092",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78564.0,
+    "amount": 0.0004
+  },
+  {
+    "trade_id": "3945170093",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78563.96,
+    "amount": 0.00022
+  },
+  {
+    "trade_id": "3945170094",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78563.92,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170095",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78562.44,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170096",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78562.43,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170097",
+    "exchange": "binance",
+    "timestamp": 1777241370139,
+    "iso_time": "2026-04-26T22:09:30.139000+00:00",
+    "side": "sell",
+    "price": 78562.42,
+    "amount": 0.00791
+  },
+  {
+    "trade_id": "3945170098",
+    "exchange": "binance",
+    "timestamp": 1777241370144,
+    "iso_time": "2026-04-26T22:09:30.144000+00:00",
+    "side": "sell",
+    "price": 78562.0,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "3945170099",
+    "exchange": "binance",
+    "timestamp": 1777241370145,
+    "iso_time": "2026-04-26T22:09:30.145000+00:00",
+    "side": "sell",
+    "price": 78562.0,
+    "amount": 0.01
+  },
+  {
+    "trade_id": "3945170100",
+    "exchange": "binance",
+    "timestamp": 1777241370145,
+    "iso_time": "2026-04-26T22:09:30.145000+00:00",
+    "side": "sell",
+    "price": 78562.0,
+    "amount": 0.00035
+  },
+  {
+    "trade_id": "3945170101",
+    "exchange": "binance",
+    "timestamp": 1777241370145,
+    "iso_time": "2026-04-26T22:09:30.145000+00:00",
+    "side": "sell",
+    "price": 78561.99,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170102",
+    "exchange": "binance",
+    "timestamp": 1777241370145,
+    "iso_time": "2026-04-26T22:09:30.145000+00:00",
+    "side": "sell",
+    "price": 78561.93,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170103",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78561.92,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170104",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78561.89,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170105",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78561.88,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170106",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78561.35,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170107",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78561.34,
+    "amount": 0.00028
+  },
+  {
+    "trade_id": "3945170108",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78560.2,
+    "amount": 0.00019
+  },
+  {
+    "trade_id": "3945170109",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78560.0,
+    "amount": 0.0004
+  },
+  {
+    "trade_id": "3945170110",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78559.91,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170111",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78559.87,
+    "amount": 0.00083
+  },
+  {
+    "trade_id": "3945170112",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78559.68,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170113",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78559.37,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170114",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78559.15,
+    "amount": 0.003
+  },
+  {
+    "trade_id": "3945170115",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78558.55,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170116",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78558.36,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "3945170117",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78558.08,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170118",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78558.0,
+    "amount": 0.0004
+  },
+  {
+    "trade_id": "3945170119",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78557.52,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170120",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78557.51,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170121",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78557.4,
+    "amount": 0.0007
+  },
+  {
+    "trade_id": "3945170122",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78557.28,
+    "amount": 0.00048
+  },
+  {
+    "trade_id": "3945170123",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78557.24,
+    "amount": 0.00019
+  },
+  {
+    "trade_id": "3945170124",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78556.67,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170125",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78556.66,
+    "amount": 0.00028
+  },
+  {
+    "trade_id": "3945170126",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78556.65,
+    "amount": 0.00028
+  },
+  {
+    "trade_id": "3945170127",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78556.25,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170128",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78556.2,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170129",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78556.0,
+    "amount": 0.0008
+  },
+  {
+    "trade_id": "3945170130",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78555.9,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170131",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78555.68,
+    "amount": 0.00047
+  },
+  {
+    "trade_id": "3945170132",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78555.58,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170133",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78554.71,
+    "amount": 0.00025
+  },
+  {
+    "trade_id": "3945170134",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78554.66,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170135",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78554.54,
+    "amount": 0.00042
+  },
+  {
+    "trade_id": "3945170136",
+    "exchange": "binance",
+    "timestamp": 1777241370146,
+    "iso_time": "2026-04-26T22:09:30.146000+00:00",
+    "side": "sell",
+    "price": 78554.53,
+    "amount": 0.00901
+  },
+  {
+    "trade_id": "3945170137",
+    "exchange": "binance",
+    "timestamp": 1777241370203,
+    "iso_time": "2026-04-26T22:09:30.203000+00:00",
+    "side": "buy",
+    "price": 78554.54,
+    "amount": 0.003
+  },
+  {
+    "trade_id": "3945170138",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78554.54,
+    "amount": 0.48751
+  },
+  {
+    "trade_id": "3945170139",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78554.55,
+    "amount": 0.00042
+  },
+  {
+    "trade_id": "3945170140",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78554.66,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170141",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78556.21,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170142",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78558.09,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170143",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78558.09,
+    "amount": 6e-05
+  },
+  {
+    "trade_id": "3945170144",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78558.55,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170145",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78559.95,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170146",
+    "exchange": "binance",
+    "timestamp": 1777241370748,
+    "iso_time": "2026-04-26T22:09:30.748000+00:00",
+    "side": "buy",
+    "price": 78560.05,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170147",
+    "exchange": "binance",
+    "timestamp": 1777241370749,
+    "iso_time": "2026-04-26T22:09:30.749000+00:00",
+    "side": "buy",
+    "price": 78561.89,
+    "amount": 0.02729
+  },
+  {
+    "trade_id": "3945170148",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78561.89,
+    "amount": 0.26386
+  },
+  {
+    "trade_id": "3945170149",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78561.9,
+    "amount": 0.00056
+  },
+  {
+    "trade_id": "3945170150",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78561.91,
+    "amount": 0.00028
+  },
+  {
+    "trade_id": "3945170151",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78561.92,
+    "amount": 0.00028
+  },
+  {
+    "trade_id": "3945170152",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78561.93,
+    "amount": 0.00035
+  },
+  {
+    "trade_id": "3945170153",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78561.94,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170154",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78562.01,
+    "amount": 0.00492
+  },
+  {
+    "trade_id": "3945170155",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78562.17,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170156",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78562.18,
+    "amount": 0.01121
+  },
+  {
+    "trade_id": "3945170157",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78562.44,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170158",
+    "exchange": "binance",
+    "timestamp": 1777241370752,
+    "iso_time": "2026-04-26T22:09:30.752000+00:00",
+    "side": "buy",
+    "price": 78562.79,
+    "amount": 0.00616
+  },
+  {
+    "trade_id": "3945170159",
+    "exchange": "binance",
+    "timestamp": 1777241370800,
+    "iso_time": "2026-04-26T22:09:30.800000+00:00",
+    "side": "buy",
+    "price": 78563.68,
+    "amount": 0.0088
+  },
+  {
+    "trade_id": "3945170160",
+    "exchange": "binance",
+    "timestamp": 1777241370800,
+    "iso_time": "2026-04-26T22:09:30.800000+00:00",
+    "side": "buy",
+    "price": 78563.69,
+    "amount": 0.00063
+  },
+  {
+    "trade_id": "3945170161",
+    "exchange": "binance",
+    "timestamp": 1777241370800,
+    "iso_time": "2026-04-26T22:09:30.800000+00:00",
+    "side": "buy",
+    "price": 78563.7,
+    "amount": 0.00042
+  },
+  {
+    "trade_id": "3945170162",
+    "exchange": "binance",
+    "timestamp": 1777241370819,
+    "iso_time": "2026-04-26T22:09:30.819000+00:00",
+    "side": "buy",
+    "price": 78563.92,
+    "amount": 0.00013
+  },
+  {
+    "trade_id": "3945170163",
+    "exchange": "binance",
+    "timestamp": 1777241370819,
+    "iso_time": "2026-04-26T22:09:30.819000+00:00",
+    "side": "buy",
+    "price": 78563.92,
+    "amount": 0.00013
+  },
+  {
+    "trade_id": "3945170164",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78563.92,
+    "amount": 0.0008
+  },
+  {
+    "trade_id": "3945170165",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78563.93,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170166",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78564.34,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170167",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78564.75,
+    "amount": 0.00035
+  },
+  {
+    "trade_id": "3945170168",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78566.33,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170169",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78567.02,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170170",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78567.69,
+    "amount": 0.00083
+  },
+  {
+    "trade_id": "3945170171",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78567.87,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170172",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78568.67,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170173",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78569.67,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170174",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78570.22,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170175",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78570.25,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170176",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78571.32,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170177",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78571.56,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170178",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78571.63,
+    "amount": 0.00028
+  },
+  {
+    "trade_id": "3945170179",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78571.84,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170180",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78571.94,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170181",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78572.2,
+    "amount": 0.00042
+  },
+  {
+    "trade_id": "3945170182",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78572.74,
+    "amount": 0.00639
+  },
+  {
+    "trade_id": "3945170183",
+    "exchange": "binance",
+    "timestamp": 1777241370865,
+    "iso_time": "2026-04-26T22:09:30.865000+00:00",
+    "side": "buy",
+    "price": 78573.16,
+    "amount": 0.00174
+  },
+  {
+    "trade_id": "3945170184",
+    "exchange": "binance",
+    "timestamp": 1777241370867,
+    "iso_time": "2026-04-26T22:09:30.867000+00:00",
+    "side": "buy",
+    "price": 78573.17,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170185",
+    "exchange": "binance",
+    "timestamp": 1777241371048,
+    "iso_time": "2026-04-26T22:09:31.048000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.025
+  },
+  {
+    "trade_id": "3945170186",
+    "exchange": "binance",
+    "timestamp": 1777241371100,
+    "iso_time": "2026-04-26T22:09:31.100000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.012
+  },
+  {
+    "trade_id": "3945170187",
+    "exchange": "binance",
+    "timestamp": 1777241371102,
+    "iso_time": "2026-04-26T22:09:31.102000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.0094
+  },
+  {
+    "trade_id": "3945170188",
+    "exchange": "binance",
+    "timestamp": 1777241372182,
+    "iso_time": "2026-04-26T22:09:32.182000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00517
+  },
+  {
+    "trade_id": "3945170189",
+    "exchange": "binance",
+    "timestamp": 1777241372182,
+    "iso_time": "2026-04-26T22:09:32.182000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00131
+  },
+  {
+    "trade_id": "3945170190",
+    "exchange": "binance",
+    "timestamp": 1777241372183,
+    "iso_time": "2026-04-26T22:09:32.183000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00039
+  },
+  {
+    "trade_id": "3945170191",
+    "exchange": "binance",
+    "timestamp": 1777241372226,
+    "iso_time": "2026-04-26T22:09:32.226000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00013
+  },
+  {
+    "trade_id": "3945170192",
+    "exchange": "binance",
+    "timestamp": 1777241372381,
+    "iso_time": "2026-04-26T22:09:32.381000+00:00",
+    "side": "buy",
+    "price": 78573.17,
+    "amount": 0.02556
+  },
+  {
+    "trade_id": "3945170193",
+    "exchange": "binance",
+    "timestamp": 1777241372758,
+    "iso_time": "2026-04-26T22:09:32.758000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00032
+  },
+  {
+    "trade_id": "3945170194",
+    "exchange": "binance",
+    "timestamp": 1777241372948,
+    "iso_time": "2026-04-26T22:09:32.948000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00026
+  },
+  {
+    "trade_id": "3945170195",
+    "exchange": "binance",
+    "timestamp": 1777241372975,
+    "iso_time": "2026-04-26T22:09:32.975000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.00033
+  },
+  {
+    "trade_id": "3945170196",
+    "exchange": "binance",
+    "timestamp": 1777241373073,
+    "iso_time": "2026-04-26T22:09:33.073000+00:00",
+    "side": "sell",
+    "price": 78573.16,
+    "amount": 0.01272
+  },
+  {
+    "trade_id": "3945170197",
+    "exchange": "binance",
+    "timestamp": 1777241373076,
+    "iso_time": "2026-04-26T22:09:33.076000+00:00",
+    "side": "sell",
+    "price": 78573.15,
+    "amount": 0.00116
+  },
+  {
+    "trade_id": "3945170198",
+    "exchange": "binance",
+    "timestamp": 1777241373076,
+    "iso_time": "2026-04-26T22:09:33.076000+00:00",
+    "side": "sell",
+    "price": 78573.14,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170199",
+    "exchange": "binance",
+    "timestamp": 1777241373077,
+    "iso_time": "2026-04-26T22:09:33.077000+00:00",
+    "side": "sell",
+    "price": 78571.08,
+    "amount": 0.00035
+  },
+  {
+    "trade_id": "3945170200",
+    "exchange": "binance",
+    "timestamp": 1777241373102,
+    "iso_time": "2026-04-26T22:09:33.102000+00:00",
+    "side": "sell",
+    "price": 78571.07,
+    "amount": 0.0028
+  },
+  {
+    "trade_id": "3945170201",
+    "exchange": "binance",
+    "timestamp": 1777241373108,
+    "iso_time": "2026-04-26T22:09:33.108000+00:00",
+    "side": "sell",
+    "price": 78571.07,
+    "amount": 0.0028
+  },
+  {
+    "trade_id": "3945170202",
+    "exchange": "binance",
+    "timestamp": 1777241373115,
+    "iso_time": "2026-04-26T22:09:33.115000+00:00",
+    "side": "sell",
+    "price": 78571.07,
+    "amount": 0.00419
+  },
+  {
+    "trade_id": "3945170203",
+    "exchange": "binance",
+    "timestamp": 1777241373115,
+    "iso_time": "2026-04-26T22:09:33.115000+00:00",
+    "side": "sell",
+    "price": 78571.06,
+    "amount": 0.00035
+  },
+  {
+    "trade_id": "3945170204",
+    "exchange": "binance",
+    "timestamp": 1777241373115,
+    "iso_time": "2026-04-26T22:09:33.115000+00:00",
+    "side": "sell",
+    "price": 78570.98,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170205",
+    "exchange": "binance",
+    "timestamp": 1777241373115,
+    "iso_time": "2026-04-26T22:09:33.115000+00:00",
+    "side": "sell",
+    "price": 78570.83,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170206",
+    "exchange": "binance",
+    "timestamp": 1777241373152,
+    "iso_time": "2026-04-26T22:09:33.152000+00:00",
+    "side": "sell",
+    "price": 78570.82,
+    "amount": 0.04884
+  },
+  {
+    "trade_id": "3945170207",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78570.82,
+    "amount": 0.0075
+  },
+  {
+    "trade_id": "3945170208",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78570.81,
+    "amount": 0.00028
+  },
+  {
+    "trade_id": "3945170209",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78570.22,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170210",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78570.14,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170211",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78566.33,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170212",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78566.22,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170213",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78566.21,
+    "amount": 0.00744
+  },
+  {
+    "trade_id": "3945170214",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78565.3,
+    "amount": 0.003
+  },
+  {
+    "trade_id": "3945170215",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78563.92,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170216",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78563.91,
+    "amount": 0.00042
+  },
+  {
+    "trade_id": "3945170217",
+    "exchange": "binance",
+    "timestamp": 1777241373165,
+    "iso_time": "2026-04-26T22:09:33.165000+00:00",
+    "side": "sell",
+    "price": 78563.68,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170218",
+    "exchange": "binance",
+    "timestamp": 1777241373240,
+    "iso_time": "2026-04-26T22:09:33.240000+00:00",
+    "side": "sell",
+    "price": 78563.67,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170219",
+    "exchange": "binance",
+    "timestamp": 1777241373243,
+    "iso_time": "2026-04-26T22:09:33.243000+00:00",
+    "side": "sell",
+    "price": 78563.67,
+    "amount": 0.31901
+  },
+  {
+    "trade_id": "3945170220",
+    "exchange": "binance",
+    "timestamp": 1777241373265,
+    "iso_time": "2026-04-26T22:09:33.265000+00:00",
+    "side": "sell",
+    "price": 78563.67,
+    "amount": 0.00839
+  },
+  {
+    "trade_id": "3945170221",
+    "exchange": "binance",
+    "timestamp": 1777241373265,
+    "iso_time": "2026-04-26T22:09:33.265000+00:00",
+    "side": "sell",
+    "price": 78563.66,
+    "amount": 0.00077
+  },
+  {
+    "trade_id": "3945170222",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78563.21,
+    "amount": 0.00307
+  },
+  {
+    "trade_id": "3945170223",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78563.2,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170224",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78562.78,
+    "amount": 0.00063
+  },
+  {
+    "trade_id": "3945170225",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78562.44,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170226",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78562.31,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170227",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78561.88,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170228",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78561.0,
+    "amount": 0.00011
+  },
+  {
+    "trade_id": "3945170229",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78560.96,
+    "amount": 0.00018
+  },
+  {
+    "trade_id": "3945170230",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78560.84,
+    "amount": 0.00047
+  },
+  {
+    "trade_id": "3945170231",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78560.24,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170232",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78560.04,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170233",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78559.91,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170234",
+    "exchange": "binance",
+    "timestamp": 1777241373267,
+    "iso_time": "2026-04-26T22:09:33.267000+00:00",
+    "side": "sell",
+    "price": 78559.87,
+    "amount": 0.00048
+  },
+  {
+    "trade_id": "3945170235",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78559.87,
+    "amount": 0.04
+  },
+  {
+    "trade_id": "3945170236",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78559.87,
+    "amount": 0.00114
+  },
+  {
+    "trade_id": "3945170237",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78559.86,
+    "amount": 0.00049
+  },
+  {
+    "trade_id": "3945170238",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78559.68,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170239",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78558.55,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170240",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78557.51,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170241",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78556.66,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170242",
+    "exchange": "binance",
+    "timestamp": 1777241374653,
+    "iso_time": "2026-04-26T22:09:34.653000+00:00",
+    "side": "sell",
+    "price": 78556.65,
+    "amount": 0.00794
+  },
+  {
+    "trade_id": "3945170243",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78556.65,
+    "amount": 0.00203
+  },
+  {
+    "trade_id": "3945170244",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78556.64,
+    "amount": 0.00042
+  },
+  {
+    "trade_id": "3945170245",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78556.01,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170246",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78555.9,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170247",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78554.7,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170248",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78554.69,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "3945170249",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78554.66,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170250",
+    "exchange": "binance",
+    "timestamp": 1777241374668,
+    "iso_time": "2026-04-26T22:09:34.668000+00:00",
+    "side": "sell",
+    "price": 78554.54,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170251",
+    "exchange": "binance",
+    "timestamp": 1777241375708,
+    "iso_time": "2026-04-26T22:09:35.708000+00:00",
+    "side": "sell",
+    "price": 78554.53,
+    "amount": 0.00685
+  },
+  {
+    "trade_id": "3945170252",
+    "exchange": "binance",
+    "timestamp": 1777241376308,
+    "iso_time": "2026-04-26T22:09:36.308000+00:00",
+    "side": "buy",
+    "price": 78554.54,
+    "amount": 0.00032
+  },
+  {
+    "trade_id": "3945170253",
+    "exchange": "binance",
+    "timestamp": 1777241377028,
+    "iso_time": "2026-04-26T22:09:37.028000+00:00",
+    "side": "buy",
+    "price": 78554.54,
+    "amount": 9e-05
+  },
+  {
+    "trade_id": "3945170254",
+    "exchange": "binance",
+    "timestamp": 1777241377188,
+    "iso_time": "2026-04-26T22:09:37.188000+00:00",
+    "side": "buy",
+    "price": 78554.54,
+    "amount": 0.06385
+  },
+  {
+    "trade_id": "3945170255",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78554.53,
+    "amount": 1.17626
+  },
+  {
+    "trade_id": "3945170256",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78554.52,
+    "amount": 0.00049
+  },
+  {
+    "trade_id": "3945170257",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78554.0,
+    "amount": 0.0008
+  },
+  {
+    "trade_id": "3945170258",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78553.63,
+    "amount": 7e-05
+  },
+  {
+    "trade_id": "3945170259",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78553.6,
+    "amount": 8e-05
+  },
+  {
+    "trade_id": "3945170260",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78552.96,
+    "amount": 0.00021
+  },
+  {
+    "trade_id": "3945170261",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78552.95,
+    "amount": 0.10964
+  },
+  {
+    "trade_id": "3945170262",
+    "exchange": "binance",
+    "timestamp": 1777241377267,
+    "iso_time": "2026-04-26T22:09:37.267000+00:00",
+    "side": "sell",
+    "price": 78552.94,
+    "amount": 0.06944
+  }
+]

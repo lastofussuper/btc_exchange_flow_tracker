@@ -1,0 +1,1802 @@
+[
+  {
+    "trade_id": "4180614",
+    "exchange": "aster",
+    "timestamp": 1777306469925,
+    "iso_time": "2026-04-27T16:14:29.925000+00:00",
+    "side": "buy",
+    "price": 76786.77,
+    "amount": 0.00696
+  },
+  {
+    "trade_id": "4180615",
+    "exchange": "aster",
+    "timestamp": 1777306469925,
+    "iso_time": "2026-04-27T16:14:29.925000+00:00",
+    "side": "buy",
+    "price": 76786.78,
+    "amount": 0.01409
+  },
+  {
+    "trade_id": "4180616",
+    "exchange": "aster",
+    "timestamp": 1777306470003,
+    "iso_time": "2026-04-27T16:14:30.003000+00:00",
+    "side": "buy",
+    "price": 76799.0,
+    "amount": 0.01395
+  },
+  {
+    "trade_id": "4180617",
+    "exchange": "aster",
+    "timestamp": 1777306481463,
+    "iso_time": "2026-04-27T16:14:41.463000+00:00",
+    "side": "buy",
+    "price": 76796.15,
+    "amount": 0.02004
+  },
+  {
+    "trade_id": "4180618",
+    "exchange": "aster",
+    "timestamp": 1777306508213,
+    "iso_time": "2026-04-27T16:15:08.213000+00:00",
+    "side": "buy",
+    "price": 76797.85,
+    "amount": 0.01986
+  },
+  {
+    "trade_id": "4180619",
+    "exchange": "aster",
+    "timestamp": 1777306520818,
+    "iso_time": "2026-04-27T16:15:20.818000+00:00",
+    "side": "buy",
+    "price": 76825.34,
+    "amount": 0.01984
+  },
+  {
+    "trade_id": "4180620",
+    "exchange": "aster",
+    "timestamp": 1777306696103,
+    "iso_time": "2026-04-27T16:18:16.103000+00:00",
+    "side": "buy",
+    "price": 76841.23,
+    "amount": 0.01996
+  },
+  {
+    "trade_id": "4180621",
+    "exchange": "aster",
+    "timestamp": 1777306702068,
+    "iso_time": "2026-04-27T16:18:22.068000+00:00",
+    "side": "buy",
+    "price": 76854.35,
+    "amount": 0.01982
+  },
+  {
+    "trade_id": "4180622",
+    "exchange": "aster",
+    "timestamp": 1777306781827,
+    "iso_time": "2026-04-27T16:19:41.827000+00:00",
+    "side": "buy",
+    "price": 76874.89,
+    "amount": 0.00668
+  },
+  {
+    "trade_id": "4180623",
+    "exchange": "aster",
+    "timestamp": 1777306781827,
+    "iso_time": "2026-04-27T16:19:41.827000+00:00",
+    "side": "buy",
+    "price": 76874.91,
+    "amount": 0.01996
+  },
+  {
+    "trade_id": "4180624",
+    "exchange": "aster",
+    "timestamp": 1777306781918,
+    "iso_time": "2026-04-27T16:19:41.918000+00:00",
+    "side": "buy",
+    "price": 76876.61,
+    "amount": 0.02013
+  },
+  {
+    "trade_id": "4180625",
+    "exchange": "aster",
+    "timestamp": 1777306782031,
+    "iso_time": "2026-04-27T16:19:42.031000+00:00",
+    "side": "buy",
+    "price": 76876.61,
+    "amount": 0.02018
+  },
+  {
+    "trade_id": "4180626",
+    "exchange": "aster",
+    "timestamp": 1777307087475,
+    "iso_time": "2026-04-27T16:24:47.475000+00:00",
+    "side": "sell",
+    "price": 76772.78,
+    "amount": 0.01368
+  },
+  {
+    "trade_id": "4180627",
+    "exchange": "aster",
+    "timestamp": 1777307087477,
+    "iso_time": "2026-04-27T16:24:47.477000+00:00",
+    "side": "sell",
+    "price": 76766.96,
+    "amount": 0.00675
+  },
+  {
+    "trade_id": "4180628",
+    "exchange": "aster",
+    "timestamp": 1777307136602,
+    "iso_time": "2026-04-27T16:25:36.602000+00:00",
+    "side": "buy",
+    "price": 76757.67,
+    "amount": 0.02001
+  },
+  {
+    "trade_id": "4180629",
+    "exchange": "aster",
+    "timestamp": 1777307206802,
+    "iso_time": "2026-04-27T16:26:46.802000+00:00",
+    "side": "buy",
+    "price": 76780.33,
+    "amount": 0.02002
+  },
+  {
+    "trade_id": "4180630",
+    "exchange": "aster",
+    "timestamp": 1777307453378,
+    "iso_time": "2026-04-27T16:30:53.378000+00:00",
+    "side": "buy",
+    "price": 76805.23,
+    "amount": 0.03284
+  },
+  {
+    "trade_id": "4180631",
+    "exchange": "aster",
+    "timestamp": 1777307544489,
+    "iso_time": "2026-04-27T16:32:24.489000+00:00",
+    "side": "buy",
+    "price": 76799.83,
+    "amount": 0.02014
+  },
+  {
+    "trade_id": "4180632",
+    "exchange": "aster",
+    "timestamp": 1777307587302,
+    "iso_time": "2026-04-27T16:33:07.302000+00:00",
+    "side": "buy",
+    "price": 76804.37,
+    "amount": 0.02003
+  },
+  {
+    "trade_id": "4180633",
+    "exchange": "aster",
+    "timestamp": 1777307587572,
+    "iso_time": "2026-04-27T16:33:07.572000+00:00",
+    "side": "buy",
+    "price": 76805.5,
+    "amount": 0.00441
+  },
+  {
+    "trade_id": "4180634",
+    "exchange": "aster",
+    "timestamp": 1777307587572,
+    "iso_time": "2026-04-27T16:33:07.572000+00:00",
+    "side": "buy",
+    "price": 76805.5,
+    "amount": 0.01574
+  },
+  {
+    "trade_id": "4180635",
+    "exchange": "aster",
+    "timestamp": 1777307587614,
+    "iso_time": "2026-04-27T16:33:07.614000+00:00",
+    "side": "buy",
+    "price": 76805.5,
+    "amount": 0.02009
+  },
+  {
+    "trade_id": "4180636",
+    "exchange": "aster",
+    "timestamp": 1777307600691,
+    "iso_time": "2026-04-27T16:33:20.691000+00:00",
+    "side": "buy",
+    "price": 76830.54,
+    "amount": 0.00612
+  },
+  {
+    "trade_id": "4180637",
+    "exchange": "aster",
+    "timestamp": 1777307662874,
+    "iso_time": "2026-04-27T16:34:22.874000+00:00",
+    "side": "buy",
+    "price": 76788.88,
+    "amount": 0.02005
+  },
+  {
+    "trade_id": "4180638",
+    "exchange": "aster",
+    "timestamp": 1777307775656,
+    "iso_time": "2026-04-27T16:36:15.656000+00:00",
+    "side": "sell",
+    "price": 76721.25,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180639",
+    "exchange": "aster",
+    "timestamp": 1777307778039,
+    "iso_time": "2026-04-27T16:36:18.039000+00:00",
+    "side": "sell",
+    "price": 76716.37,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180640",
+    "exchange": "aster",
+    "timestamp": 1777307779138,
+    "iso_time": "2026-04-27T16:36:19.138000+00:00",
+    "side": "sell",
+    "price": 76716.31,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180641",
+    "exchange": "aster",
+    "timestamp": 1777307780748,
+    "iso_time": "2026-04-27T16:36:20.748000+00:00",
+    "side": "sell",
+    "price": 76716.31,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180642",
+    "exchange": "aster",
+    "timestamp": 1777307781848,
+    "iso_time": "2026-04-27T16:36:21.848000+00:00",
+    "side": "sell",
+    "price": 76717.94,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180643",
+    "exchange": "aster",
+    "timestamp": 1777307783398,
+    "iso_time": "2026-04-27T16:36:23.398000+00:00",
+    "side": "sell",
+    "price": 76717.94,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180644",
+    "exchange": "aster",
+    "timestamp": 1777307784611,
+    "iso_time": "2026-04-27T16:36:24.611000+00:00",
+    "side": "sell",
+    "price": 76717.94,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180645",
+    "exchange": "aster",
+    "timestamp": 1777307785863,
+    "iso_time": "2026-04-27T16:36:25.863000+00:00",
+    "side": "sell",
+    "price": 76717.94,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180646",
+    "exchange": "aster",
+    "timestamp": 1777307787393,
+    "iso_time": "2026-04-27T16:36:27.393000+00:00",
+    "side": "sell",
+    "price": 76717.94,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180647",
+    "exchange": "aster",
+    "timestamp": 1777307789850,
+    "iso_time": "2026-04-27T16:36:29.850000+00:00",
+    "side": "sell",
+    "price": 76721.0,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180648",
+    "exchange": "aster",
+    "timestamp": 1777307792151,
+    "iso_time": "2026-04-27T16:36:32.151000+00:00",
+    "side": "sell",
+    "price": 76721.0,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180649",
+    "exchange": "aster",
+    "timestamp": 1777307793937,
+    "iso_time": "2026-04-27T16:36:33.937000+00:00",
+    "side": "sell",
+    "price": 76721.0,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180650",
+    "exchange": "aster",
+    "timestamp": 1777307796822,
+    "iso_time": "2026-04-27T16:36:36.822000+00:00",
+    "side": "sell",
+    "price": 76694.58,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180651",
+    "exchange": "aster",
+    "timestamp": 1777307798553,
+    "iso_time": "2026-04-27T16:36:38.553000+00:00",
+    "side": "sell",
+    "price": 76687.17,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180652",
+    "exchange": "aster",
+    "timestamp": 1777307800217,
+    "iso_time": "2026-04-27T16:36:40.217000+00:00",
+    "side": "sell",
+    "price": 76687.17,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180653",
+    "exchange": "aster",
+    "timestamp": 1777307808460,
+    "iso_time": "2026-04-27T16:36:48.460000+00:00",
+    "side": "sell",
+    "price": 76683.14,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180654",
+    "exchange": "aster",
+    "timestamp": 1777307810810,
+    "iso_time": "2026-04-27T16:36:50.810000+00:00",
+    "side": "sell",
+    "price": 76682.03,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180655",
+    "exchange": "aster",
+    "timestamp": 1777307816144,
+    "iso_time": "2026-04-27T16:36:56.144000+00:00",
+    "side": "buy",
+    "price": 76699.52,
+    "amount": 0.01981
+  },
+  {
+    "trade_id": "4180656",
+    "exchange": "aster",
+    "timestamp": 1777307816241,
+    "iso_time": "2026-04-27T16:36:56.241000+00:00",
+    "side": "buy",
+    "price": 76699.52,
+    "amount": 0.01993
+  },
+  {
+    "trade_id": "4180657",
+    "exchange": "aster",
+    "timestamp": 1777307816282,
+    "iso_time": "2026-04-27T16:36:56.282000+00:00",
+    "side": "buy",
+    "price": 76699.52,
+    "amount": 0.02013
+  },
+  {
+    "trade_id": "4180658",
+    "exchange": "aster",
+    "timestamp": 1777308109147,
+    "iso_time": "2026-04-27T16:41:49.147000+00:00",
+    "side": "buy",
+    "price": 76631.61,
+    "amount": 0.00608
+  },
+  {
+    "trade_id": "4180659",
+    "exchange": "aster",
+    "timestamp": 1777308109171,
+    "iso_time": "2026-04-27T16:41:49.171000+00:00",
+    "side": "buy",
+    "price": 76636.69,
+    "amount": 0.01243
+  },
+  {
+    "trade_id": "4180660",
+    "exchange": "aster",
+    "timestamp": 1777308121068,
+    "iso_time": "2026-04-27T16:42:01.068000+00:00",
+    "side": "buy",
+    "price": 76656.48,
+    "amount": 0.01985
+  },
+  {
+    "trade_id": "4180661",
+    "exchange": "aster",
+    "timestamp": 1777308665681,
+    "iso_time": "2026-04-27T16:51:05.681000+00:00",
+    "side": "buy",
+    "price": 76673.61,
+    "amount": 0.00672
+  },
+  {
+    "trade_id": "4180662",
+    "exchange": "aster",
+    "timestamp": 1777308665681,
+    "iso_time": "2026-04-27T16:51:05.681000+00:00",
+    "side": "buy",
+    "price": 76673.7,
+    "amount": 0.0068
+  },
+  {
+    "trade_id": "4180663",
+    "exchange": "aster",
+    "timestamp": 1777308665689,
+    "iso_time": "2026-04-27T16:51:05.689000+00:00",
+    "side": "buy",
+    "price": 76673.7,
+    "amount": 0.01323
+  },
+  {
+    "trade_id": "4180664",
+    "exchange": "aster",
+    "timestamp": 1777308870863,
+    "iso_time": "2026-04-27T16:54:30.863000+00:00",
+    "side": "buy",
+    "price": 76694.16,
+    "amount": 0.00596
+  },
+  {
+    "trade_id": "4180665",
+    "exchange": "aster",
+    "timestamp": 1777308870863,
+    "iso_time": "2026-04-27T16:54:30.863000+00:00",
+    "side": "buy",
+    "price": 76694.17,
+    "amount": 0.02002
+  },
+  {
+    "trade_id": "4180666",
+    "exchange": "aster",
+    "timestamp": 1777309039195,
+    "iso_time": "2026-04-27T16:57:19.195000+00:00",
+    "side": "sell",
+    "price": 76622.25,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180667",
+    "exchange": "aster",
+    "timestamp": 1777309039195,
+    "iso_time": "2026-04-27T16:57:19.195000+00:00",
+    "side": "sell",
+    "price": 76616.03,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "4180668",
+    "exchange": "aster",
+    "timestamp": 1777309127761,
+    "iso_time": "2026-04-27T16:58:47.761000+00:00",
+    "side": "buy",
+    "price": 76615.0,
+    "amount": 0.01687
+  },
+  {
+    "trade_id": "4180669",
+    "exchange": "aster",
+    "timestamp": 1777309141854,
+    "iso_time": "2026-04-27T16:59:01.854000+00:00",
+    "side": "buy",
+    "price": 76620.96,
+    "amount": 0.00698
+  },
+  {
+    "trade_id": "4180670",
+    "exchange": "aster",
+    "timestamp": 1777309431785,
+    "iso_time": "2026-04-27T17:03:51.785000+00:00",
+    "side": "buy",
+    "price": 76749.53,
+    "amount": 0.01538
+  },
+  {
+    "trade_id": "4180671",
+    "exchange": "aster",
+    "timestamp": 1777309431785,
+    "iso_time": "2026-04-27T17:03:51.785000+00:00",
+    "side": "buy",
+    "price": 76749.53,
+    "amount": 0.00457
+  },
+  {
+    "trade_id": "4180672",
+    "exchange": "aster",
+    "timestamp": 1777309455922,
+    "iso_time": "2026-04-27T17:04:15.922000+00:00",
+    "side": "sell",
+    "price": 76772.12,
+    "amount": 0.03178
+  },
+  {
+    "trade_id": "4180673",
+    "exchange": "aster",
+    "timestamp": 1777309457583,
+    "iso_time": "2026-04-27T17:04:17.583000+00:00",
+    "side": "buy",
+    "price": 76775.49,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180674",
+    "exchange": "aster",
+    "timestamp": 1777309460421,
+    "iso_time": "2026-04-27T17:04:20.421000+00:00",
+    "side": "buy",
+    "price": 76784.58,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "4180675",
+    "exchange": "aster",
+    "timestamp": 1777309599482,
+    "iso_time": "2026-04-27T17:06:39.482000+00:00",
+    "side": "sell",
+    "price": 76739.75,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180676",
+    "exchange": "aster",
+    "timestamp": 1777310309824,
+    "iso_time": "2026-04-27T17:18:29.824000+00:00",
+    "side": "sell",
+    "price": 76693.0,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180677",
+    "exchange": "aster",
+    "timestamp": 1777310594577,
+    "iso_time": "2026-04-27T17:23:14.577000+00:00",
+    "side": "buy",
+    "price": 76708.37,
+    "amount": 0.00647
+  },
+  {
+    "trade_id": "4180678",
+    "exchange": "aster",
+    "timestamp": 1777310608973,
+    "iso_time": "2026-04-27T17:23:28.973000+00:00",
+    "side": "sell",
+    "price": 76740.95,
+    "amount": 0.01369
+  },
+  {
+    "trade_id": "4180679",
+    "exchange": "aster",
+    "timestamp": 1777310748719,
+    "iso_time": "2026-04-27T17:25:48.719000+00:00",
+    "side": "buy",
+    "price": 76846.38,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180680",
+    "exchange": "aster",
+    "timestamp": 1777310761279,
+    "iso_time": "2026-04-27T17:26:01.279000+00:00",
+    "side": "buy",
+    "price": 76847.96,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180681",
+    "exchange": "aster",
+    "timestamp": 1777310793224,
+    "iso_time": "2026-04-27T17:26:33.224000+00:00",
+    "side": "buy",
+    "price": 76893.22,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180682",
+    "exchange": "aster",
+    "timestamp": 1777310806175,
+    "iso_time": "2026-04-27T17:26:46.175000+00:00",
+    "side": "buy",
+    "price": 76861.34,
+    "amount": 0.00614
+  },
+  {
+    "trade_id": "4180683",
+    "exchange": "aster",
+    "timestamp": 1777310830357,
+    "iso_time": "2026-04-27T17:27:10.357000+00:00",
+    "side": "sell",
+    "price": 76881.43,
+    "amount": 0.01365
+  },
+  {
+    "trade_id": "4180684",
+    "exchange": "aster",
+    "timestamp": 1777310900974,
+    "iso_time": "2026-04-27T17:28:20.974000+00:00",
+    "side": "sell",
+    "price": 76869.62,
+    "amount": 0.00382
+  },
+  {
+    "trade_id": "4180685",
+    "exchange": "aster",
+    "timestamp": 1777310904725,
+    "iso_time": "2026-04-27T17:28:24.725000+00:00",
+    "side": "buy",
+    "price": 76898.62,
+    "amount": 0.00691
+  },
+  {
+    "trade_id": "4180686",
+    "exchange": "aster",
+    "timestamp": 1777311052432,
+    "iso_time": "2026-04-27T17:30:52.432000+00:00",
+    "side": "buy",
+    "price": 76925.04,
+    "amount": 0.01981
+  },
+  {
+    "trade_id": "4180687",
+    "exchange": "aster",
+    "timestamp": 1777311322061,
+    "iso_time": "2026-04-27T17:35:22.061000+00:00",
+    "side": "sell",
+    "price": 76938.53,
+    "amount": 0.01365
+  },
+  {
+    "trade_id": "4180688",
+    "exchange": "aster",
+    "timestamp": 1777311624031,
+    "iso_time": "2026-04-27T17:40:24.031000+00:00",
+    "side": "sell",
+    "price": 76805.88,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180689",
+    "exchange": "aster",
+    "timestamp": 1777311734639,
+    "iso_time": "2026-04-27T17:42:14.639000+00:00",
+    "side": "buy",
+    "price": 76808.8,
+    "amount": 0.00683
+  },
+  {
+    "trade_id": "4180690",
+    "exchange": "aster",
+    "timestamp": 1777311753564,
+    "iso_time": "2026-04-27T17:42:33.564000+00:00",
+    "side": "buy",
+    "price": 76832.13,
+    "amount": 0.00669
+  },
+  {
+    "trade_id": "4180691",
+    "exchange": "aster",
+    "timestamp": 1777311753564,
+    "iso_time": "2026-04-27T17:42:33.564000+00:00",
+    "side": "buy",
+    "price": 76832.14,
+    "amount": 0.02003
+  },
+  {
+    "trade_id": "4180692",
+    "exchange": "aster",
+    "timestamp": 1777311753577,
+    "iso_time": "2026-04-27T17:42:33.577000+00:00",
+    "side": "buy",
+    "price": 76843.98,
+    "amount": 0.01365
+  },
+  {
+    "trade_id": "4180693",
+    "exchange": "aster",
+    "timestamp": 1777311753589,
+    "iso_time": "2026-04-27T17:42:33.589000+00:00",
+    "side": "buy",
+    "price": 76845.08,
+    "amount": 0.00669
+  },
+  {
+    "trade_id": "4180694",
+    "exchange": "aster",
+    "timestamp": 1777311753589,
+    "iso_time": "2026-04-27T17:42:33.589000+00:00",
+    "side": "buy",
+    "price": 76845.09,
+    "amount": 0.02
+  },
+  {
+    "trade_id": "4180695",
+    "exchange": "aster",
+    "timestamp": 1777311753601,
+    "iso_time": "2026-04-27T17:42:33.601000+00:00",
+    "side": "buy",
+    "price": 76859.67,
+    "amount": 0.01786
+  },
+  {
+    "trade_id": "4180696",
+    "exchange": "aster",
+    "timestamp": 1777311838612,
+    "iso_time": "2026-04-27T17:43:58.612000+00:00",
+    "side": "sell",
+    "price": 76892.67,
+    "amount": 0.01366
+  },
+  {
+    "trade_id": "4180697",
+    "exchange": "aster",
+    "timestamp": 1777311843735,
+    "iso_time": "2026-04-27T17:44:03.735000+00:00",
+    "side": "buy",
+    "price": 76909.56,
+    "amount": 0.01996
+  },
+  {
+    "trade_id": "4180698",
+    "exchange": "aster",
+    "timestamp": 1777311843735,
+    "iso_time": "2026-04-27T17:44:03.735000+00:00",
+    "side": "buy",
+    "price": 76911.75,
+    "amount": 0.00698
+  },
+  {
+    "trade_id": "4180699",
+    "exchange": "aster",
+    "timestamp": 1777311843775,
+    "iso_time": "2026-04-27T17:44:03.775000+00:00",
+    "side": "buy",
+    "price": 76921.27,
+    "amount": 0.00607
+  },
+  {
+    "trade_id": "4180700",
+    "exchange": "aster",
+    "timestamp": 1777312325210,
+    "iso_time": "2026-04-27T17:52:05.210000+00:00",
+    "side": "buy",
+    "price": 76790.59,
+    "amount": 0.01986
+  },
+  {
+    "trade_id": "4180701",
+    "exchange": "aster",
+    "timestamp": 1777312423340,
+    "iso_time": "2026-04-27T17:53:43.340000+00:00",
+    "side": "sell",
+    "price": 76753.27,
+    "amount": 0.01367
+  },
+  {
+    "trade_id": "4180702",
+    "exchange": "aster",
+    "timestamp": 1777312423340,
+    "iso_time": "2026-04-27T17:53:43.340000+00:00",
+    "side": "sell",
+    "price": 76745.68,
+    "amount": 0.00593
+  },
+  {
+    "trade_id": "4180703",
+    "exchange": "aster",
+    "timestamp": 1777312423340,
+    "iso_time": "2026-04-27T17:53:43.340000+00:00",
+    "side": "sell",
+    "price": 76744.39,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180704",
+    "exchange": "aster",
+    "timestamp": 1777312423340,
+    "iso_time": "2026-04-27T17:53:43.340000+00:00",
+    "side": "sell",
+    "price": 76737.8,
+    "amount": 0.00684
+  },
+  {
+    "trade_id": "4180705",
+    "exchange": "aster",
+    "timestamp": 1777312423340,
+    "iso_time": "2026-04-27T17:53:43.340000+00:00",
+    "side": "sell",
+    "price": 76735.13,
+    "amount": 0.00013
+  },
+  {
+    "trade_id": "4180706",
+    "exchange": "aster",
+    "timestamp": 1777312423351,
+    "iso_time": "2026-04-27T17:53:43.351000+00:00",
+    "side": "sell",
+    "price": 76735.13,
+    "amount": 0.0197
+  },
+  {
+    "trade_id": "4180707",
+    "exchange": "aster",
+    "timestamp": 1777312423351,
+    "iso_time": "2026-04-27T17:53:43.351000+00:00",
+    "side": "sell",
+    "price": 76732.46,
+    "amount": 0.04298
+  },
+  {
+    "trade_id": "4180708",
+    "exchange": "aster",
+    "timestamp": 1777312512286,
+    "iso_time": "2026-04-27T17:55:12.286000+00:00",
+    "side": "sell",
+    "price": 76761.16,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180709",
+    "exchange": "aster",
+    "timestamp": 1777312758662,
+    "iso_time": "2026-04-27T17:59:18.662000+00:00",
+    "side": "buy",
+    "price": 76726.86,
+    "amount": 0.02001
+  },
+  {
+    "trade_id": "4180710",
+    "exchange": "aster",
+    "timestamp": 1777312870725,
+    "iso_time": "2026-04-27T18:01:10.725000+00:00",
+    "side": "buy",
+    "price": 76775.49,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180711",
+    "exchange": "aster",
+    "timestamp": 1777313357091,
+    "iso_time": "2026-04-27T18:09:17.091000+00:00",
+    "side": "sell",
+    "price": 76709.85,
+    "amount": 0.007
+  },
+  {
+    "trade_id": "4180712",
+    "exchange": "aster",
+    "timestamp": 1777313552441,
+    "iso_time": "2026-04-27T18:12:32.441000+00:00",
+    "side": "buy",
+    "price": 76729.44,
+    "amount": 0.006
+  },
+  {
+    "trade_id": "4180713",
+    "exchange": "aster",
+    "timestamp": 1777313552441,
+    "iso_time": "2026-04-27T18:12:32.441000+00:00",
+    "side": "buy",
+    "price": 76729.45,
+    "amount": 0.01984
+  },
+  {
+    "trade_id": "4180714",
+    "exchange": "aster",
+    "timestamp": 1777313552441,
+    "iso_time": "2026-04-27T18:12:32.441000+00:00",
+    "side": "buy",
+    "price": 76736.18,
+    "amount": 0.00656
+  },
+  {
+    "trade_id": "4180715",
+    "exchange": "aster",
+    "timestamp": 1777313552441,
+    "iso_time": "2026-04-27T18:12:32.441000+00:00",
+    "side": "buy",
+    "price": 76741.15,
+    "amount": 0.00071
+  },
+  {
+    "trade_id": "4180716",
+    "exchange": "aster",
+    "timestamp": 1777313552441,
+    "iso_time": "2026-04-27T18:12:32.441000+00:00",
+    "side": "buy",
+    "price": 76741.15,
+    "amount": 0.01928
+  },
+  {
+    "trade_id": "4180717",
+    "exchange": "aster",
+    "timestamp": 1777313864193,
+    "iso_time": "2026-04-27T18:17:44.193000+00:00",
+    "side": "buy",
+    "price": 76856.5,
+    "amount": 0.01999
+  },
+  {
+    "trade_id": "4180718",
+    "exchange": "aster",
+    "timestamp": 1777314024585,
+    "iso_time": "2026-04-27T18:20:24.585000+00:00",
+    "side": "sell",
+    "price": 76795.46,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180719",
+    "exchange": "aster",
+    "timestamp": 1777314322620,
+    "iso_time": "2026-04-27T18:25:22.620000+00:00",
+    "side": "sell",
+    "price": 76762.72,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180720",
+    "exchange": "aster",
+    "timestamp": 1777314498142,
+    "iso_time": "2026-04-27T18:28:18.142000+00:00",
+    "side": "buy",
+    "price": 76692.48,
+    "amount": 0.00061
+  },
+  {
+    "trade_id": "4180721",
+    "exchange": "aster",
+    "timestamp": 1777316775749,
+    "iso_time": "2026-04-27T19:06:15.749000+00:00",
+    "side": "sell",
+    "price": 76766.1,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180722",
+    "exchange": "aster",
+    "timestamp": 1777316775749,
+    "iso_time": "2026-04-27T19:06:15.749000+00:00",
+    "side": "sell",
+    "price": 76728.87,
+    "amount": 0.00061
+  },
+  {
+    "trade_id": "4180723",
+    "exchange": "aster",
+    "timestamp": 1777317621768,
+    "iso_time": "2026-04-27T19:20:21.768000+00:00",
+    "side": "sell",
+    "price": 76819.26,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180724",
+    "exchange": "aster",
+    "timestamp": 1777318039830,
+    "iso_time": "2026-04-27T19:27:19.830000+00:00",
+    "side": "sell",
+    "price": 76733.61,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180725",
+    "exchange": "aster",
+    "timestamp": 1777318162191,
+    "iso_time": "2026-04-27T19:29:22.191000+00:00",
+    "side": "sell",
+    "price": 76659.07,
+    "amount": 0.00687
+  },
+  {
+    "trade_id": "4180726",
+    "exchange": "aster",
+    "timestamp": 1777318167917,
+    "iso_time": "2026-04-27T19:29:27.917000+00:00",
+    "side": "buy",
+    "price": 76670.5,
+    "amount": 0.00061
+  },
+  {
+    "trade_id": "4180727",
+    "exchange": "aster",
+    "timestamp": 1777318174097,
+    "iso_time": "2026-04-27T19:29:34.097000+00:00",
+    "side": "sell",
+    "price": 76634.17,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180728",
+    "exchange": "aster",
+    "timestamp": 1777318229813,
+    "iso_time": "2026-04-27T19:30:29.813000+00:00",
+    "side": "sell",
+    "price": 76616.03,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "4180729",
+    "exchange": "aster",
+    "timestamp": 1777318229858,
+    "iso_time": "2026-04-27T19:30:29.858000+00:00",
+    "side": "sell",
+    "price": 76593.48,
+    "amount": 0.00163
+  },
+  {
+    "trade_id": "4180730",
+    "exchange": "aster",
+    "timestamp": 1777318240432,
+    "iso_time": "2026-04-27T19:30:40.432000+00:00",
+    "side": "buy",
+    "price": 76610.06,
+    "amount": 0.03132
+  },
+  {
+    "trade_id": "4180731",
+    "exchange": "aster",
+    "timestamp": 1777318242459,
+    "iso_time": "2026-04-27T19:30:42.459000+00:00",
+    "side": "sell",
+    "price": 76572.82,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180732",
+    "exchange": "aster",
+    "timestamp": 1777318242459,
+    "iso_time": "2026-04-27T19:30:42.459000+00:00",
+    "side": "sell",
+    "price": 76572.53,
+    "amount": 0.01363
+  },
+  {
+    "trade_id": "4180733",
+    "exchange": "aster",
+    "timestamp": 1777318242699,
+    "iso_time": "2026-04-27T19:30:42.699000+00:00",
+    "side": "sell",
+    "price": 76548.61,
+    "amount": 0.00163
+  },
+  {
+    "trade_id": "4180734",
+    "exchange": "aster",
+    "timestamp": 1777318242893,
+    "iso_time": "2026-04-27T19:30:42.893000+00:00",
+    "side": "sell",
+    "price": 76502.66,
+    "amount": 0.00114
+  },
+  {
+    "trade_id": "4180735",
+    "exchange": "aster",
+    "timestamp": 1777318242893,
+    "iso_time": "2026-04-27T19:30:42.893000+00:00",
+    "side": "sell",
+    "price": 76500.0,
+    "amount": 0.00149
+  },
+  {
+    "trade_id": "4180736",
+    "exchange": "aster",
+    "timestamp": 1777318242893,
+    "iso_time": "2026-04-27T19:30:42.893000+00:00",
+    "side": "sell",
+    "price": 76500.0,
+    "amount": 0.00149
+  },
+  {
+    "trade_id": "4180737",
+    "exchange": "aster",
+    "timestamp": 1777318242893,
+    "iso_time": "2026-04-27T19:30:42.893000+00:00",
+    "side": "sell",
+    "price": 76500.0,
+    "amount": 0.01666
+  },
+  {
+    "trade_id": "4180738",
+    "exchange": "aster",
+    "timestamp": 1777318372122,
+    "iso_time": "2026-04-27T19:32:52.122000+00:00",
+    "side": "sell",
+    "price": 76618.09,
+    "amount": 0.00606
+  },
+  {
+    "trade_id": "4180739",
+    "exchange": "aster",
+    "timestamp": 1777318390588,
+    "iso_time": "2026-04-27T19:33:10.588000+00:00",
+    "side": "sell",
+    "price": 76576.15,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180740",
+    "exchange": "aster",
+    "timestamp": 1777318431437,
+    "iso_time": "2026-04-27T19:33:51.437000+00:00",
+    "side": "buy",
+    "price": 76588.63,
+    "amount": 0.00163
+  },
+  {
+    "trade_id": "4180741",
+    "exchange": "aster",
+    "timestamp": 1777318431445,
+    "iso_time": "2026-04-27T19:33:51.445000+00:00",
+    "side": "buy",
+    "price": 76598.34,
+    "amount": 0.01984
+  },
+  {
+    "trade_id": "4180742",
+    "exchange": "aster",
+    "timestamp": 1777318431445,
+    "iso_time": "2026-04-27T19:33:51.445000+00:00",
+    "side": "buy",
+    "price": 76603.52,
+    "amount": 0.0137
+  },
+  {
+    "trade_id": "4180743",
+    "exchange": "aster",
+    "timestamp": 1777318431635,
+    "iso_time": "2026-04-27T19:33:51.635000+00:00",
+    "side": "buy",
+    "price": 76607.42,
+    "amount": 0.00163
+  },
+  {
+    "trade_id": "4180744",
+    "exchange": "aster",
+    "timestamp": 1777318776570,
+    "iso_time": "2026-04-27T19:39:36.570000+00:00",
+    "side": "sell",
+    "price": 76566.1,
+    "amount": 0.00702
+  },
+  {
+    "trade_id": "4180745",
+    "exchange": "aster",
+    "timestamp": 1777318776615,
+    "iso_time": "2026-04-27T19:39:36.615000+00:00",
+    "side": "sell",
+    "price": 76559.83,
+    "amount": 0.01371
+  },
+  {
+    "trade_id": "4180746",
+    "exchange": "aster",
+    "timestamp": 1777318926683,
+    "iso_time": "2026-04-27T19:42:06.683000+00:00",
+    "side": "buy",
+    "price": 76729.3,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180747",
+    "exchange": "aster",
+    "timestamp": 1777319006723,
+    "iso_time": "2026-04-27T19:43:26.723000+00:00",
+    "side": "buy",
+    "price": 76784.58,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "4180748",
+    "exchange": "aster",
+    "timestamp": 1777319006723,
+    "iso_time": "2026-04-27T19:43:26.723000+00:00",
+    "side": "sell",
+    "price": 76778.17,
+    "amount": 0.00061
+  },
+  {
+    "trade_id": "4180749",
+    "exchange": "aster",
+    "timestamp": 1777319011395,
+    "iso_time": "2026-04-27T19:43:31.395000+00:00",
+    "side": "sell",
+    "price": 76762.36,
+    "amount": 0.00661
+  },
+  {
+    "trade_id": "4180750",
+    "exchange": "aster",
+    "timestamp": 1777319061674,
+    "iso_time": "2026-04-27T19:44:21.674000+00:00",
+    "side": "buy",
+    "price": 76785.68,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180751",
+    "exchange": "aster",
+    "timestamp": 1777319075068,
+    "iso_time": "2026-04-27T19:44:35.068000+00:00",
+    "side": "buy",
+    "price": 76787.43,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180752",
+    "exchange": "aster",
+    "timestamp": 1777320144979,
+    "iso_time": "2026-04-27T20:02:24.979000+00:00",
+    "side": "sell",
+    "price": 76858.63,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180753",
+    "exchange": "aster",
+    "timestamp": 1777320146454,
+    "iso_time": "2026-04-27T20:02:26.454000+00:00",
+    "side": "sell",
+    "price": 76858.62,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180754",
+    "exchange": "aster",
+    "timestamp": 1777320147374,
+    "iso_time": "2026-04-27T20:02:27.374000+00:00",
+    "side": "sell",
+    "price": 76858.62,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180755",
+    "exchange": "aster",
+    "timestamp": 1777320149954,
+    "iso_time": "2026-04-27T20:02:29.954000+00:00",
+    "side": "sell",
+    "price": 76852.01,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180756",
+    "exchange": "aster",
+    "timestamp": 1777320150941,
+    "iso_time": "2026-04-27T20:02:30.941000+00:00",
+    "side": "sell",
+    "price": 76852.01,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180757",
+    "exchange": "aster",
+    "timestamp": 1777320222316,
+    "iso_time": "2026-04-27T20:03:42.316000+00:00",
+    "side": "sell",
+    "price": 76857.95,
+    "amount": 0.01366
+  },
+  {
+    "trade_id": "4180758",
+    "exchange": "aster",
+    "timestamp": 1777320349821,
+    "iso_time": "2026-04-27T20:05:49.821000+00:00",
+    "side": "buy",
+    "price": 76953.5,
+    "amount": 0.00014
+  },
+  {
+    "trade_id": "4180759",
+    "exchange": "aster",
+    "timestamp": 1777320373574,
+    "iso_time": "2026-04-27T20:06:13.574000+00:00",
+    "side": "buy",
+    "price": 76982.51,
+    "amount": 0.00077
+  },
+  {
+    "trade_id": "4180760",
+    "exchange": "aster",
+    "timestamp": 1777322237257,
+    "iso_time": "2026-04-27T20:37:17.257000+00:00",
+    "side": "buy",
+    "price": 77032.67,
+    "amount": 0.00162
+  },
+  {
+    "trade_id": "4180761",
+    "exchange": "aster",
+    "timestamp": 1777322237285,
+    "iso_time": "2026-04-27T20:37:17.285000+00:00",
+    "side": "buy",
+    "price": 77044.59,
+    "amount": 0.01364
+  },
+  {
+    "trade_id": "4180762",
+    "exchange": "aster",
+    "timestamp": 1777322237285,
+    "iso_time": "2026-04-27T20:37:17.285000+00:00",
+    "side": "buy",
+    "price": 77044.91,
+    "amount": 0.0064
+  },
+  {
+    "trade_id": "4180763",
+    "exchange": "aster",
+    "timestamp": 1777322237299,
+    "iso_time": "2026-04-27T20:37:17.299000+00:00",
+    "side": "buy",
+    "price": 77057.31,
+    "amount": 0.01988
+  },
+  {
+    "trade_id": "4180764",
+    "exchange": "aster",
+    "timestamp": 1777322238219,
+    "iso_time": "2026-04-27T20:37:18.219000+00:00",
+    "side": "buy",
+    "price": 77071.48,
+    "amount": 0.07467
+  },
+  {
+    "trade_id": "4180765",
+    "exchange": "aster",
+    "timestamp": 1777322259185,
+    "iso_time": "2026-04-27T20:37:39.185000+00:00",
+    "side": "buy",
+    "price": 77048.91,
+    "amount": 0.06816
+  },
+  {
+    "trade_id": "4180766",
+    "exchange": "aster",
+    "timestamp": 1777322265431,
+    "iso_time": "2026-04-27T20:37:45.431000+00:00",
+    "side": "buy",
+    "price": 77048.89,
+    "amount": 0.06578
+  },
+  {
+    "trade_id": "4180767",
+    "exchange": "aster",
+    "timestamp": 1777322269878,
+    "iso_time": "2026-04-27T20:37:49.878000+00:00",
+    "side": "buy",
+    "price": 77039.19,
+    "amount": 0.06554
+  },
+  {
+    "trade_id": "4180768",
+    "exchange": "aster",
+    "timestamp": 1777322269974,
+    "iso_time": "2026-04-27T20:37:49.974000+00:00",
+    "side": "buy",
+    "price": 77039.19,
+    "amount": 0.06554
+  },
+  {
+    "trade_id": "4180769",
+    "exchange": "aster",
+    "timestamp": 1777322667071,
+    "iso_time": "2026-04-27T20:44:27.071000+00:00",
+    "side": "buy",
+    "price": 76990.77,
+    "amount": 0.06933
+  },
+  {
+    "trade_id": "4180770",
+    "exchange": "aster",
+    "timestamp": 1777322667182,
+    "iso_time": "2026-04-27T20:44:27.182000+00:00",
+    "side": "buy",
+    "price": 76990.77,
+    "amount": 0.06978
+  },
+  {
+    "trade_id": "4180771",
+    "exchange": "aster",
+    "timestamp": 1777322667334,
+    "iso_time": "2026-04-27T20:44:27.334000+00:00",
+    "side": "buy",
+    "price": 76990.77,
+    "amount": 0.07327
+  },
+  {
+    "trade_id": "4180772",
+    "exchange": "aster",
+    "timestamp": 1777322720531,
+    "iso_time": "2026-04-27T20:45:20.531000+00:00",
+    "side": "buy",
+    "price": 76981.44,
+    "amount": 0.06782
+  },
+  {
+    "trade_id": "4180773",
+    "exchange": "aster",
+    "timestamp": 1777322720684,
+    "iso_time": "2026-04-27T20:45:20.684000+00:00",
+    "side": "buy",
+    "price": 76981.44,
+    "amount": 0.0682
+  },
+  {
+    "trade_id": "4180774",
+    "exchange": "aster",
+    "timestamp": 1777322721127,
+    "iso_time": "2026-04-27T20:45:21.127000+00:00",
+    "side": "buy",
+    "price": 76981.44,
+    "amount": 0.06609
+  },
+  {
+    "trade_id": "4180775",
+    "exchange": "aster",
+    "timestamp": 1777322721222,
+    "iso_time": "2026-04-27T20:45:21.222000+00:00",
+    "side": "buy",
+    "price": 76981.44,
+    "amount": 0.06703
+  },
+  {
+    "trade_id": "4180776",
+    "exchange": "aster",
+    "timestamp": 1777322721568,
+    "iso_time": "2026-04-27T20:45:21.568000+00:00",
+    "side": "buy",
+    "price": 76981.44,
+    "amount": 0.06539
+  },
+  {
+    "trade_id": "4180777",
+    "exchange": "aster",
+    "timestamp": 1777322760191,
+    "iso_time": "2026-04-27T20:46:00.191000+00:00",
+    "side": "sell",
+    "price": 76960.73,
+    "amount": 0.00595
+  },
+  {
+    "trade_id": "4180778",
+    "exchange": "aster",
+    "timestamp": 1777322760200,
+    "iso_time": "2026-04-27T20:46:00.200000+00:00",
+    "side": "sell",
+    "price": 76956.26,
+    "amount": 0.00628
+  },
+  {
+    "trade_id": "4180779",
+    "exchange": "aster",
+    "timestamp": 1777322760200,
+    "iso_time": "2026-04-27T20:46:00.200000+00:00",
+    "side": "sell",
+    "price": 76956.25,
+    "amount": 0.00162
+  },
+  {
+    "trade_id": "4180780",
+    "exchange": "aster",
+    "timestamp": 1777322760208,
+    "iso_time": "2026-04-27T20:46:00.208000+00:00",
+    "side": "sell",
+    "price": 76951.08,
+    "amount": 0.01364
+  },
+  {
+    "trade_id": "4180781",
+    "exchange": "aster",
+    "timestamp": 1777323323576,
+    "iso_time": "2026-04-27T20:55:23.576000+00:00",
+    "side": "sell",
+    "price": 76961.57,
+    "amount": 0.00704
+  },
+  {
+    "trade_id": "4180782",
+    "exchange": "aster",
+    "timestamp": 1777323323576,
+    "iso_time": "2026-04-27T20:55:23.576000+00:00",
+    "side": "sell",
+    "price": 76956.55,
+    "amount": 0.00677
+  },
+  {
+    "trade_id": "4180783",
+    "exchange": "aster",
+    "timestamp": 1777323614768,
+    "iso_time": "2026-04-27T21:00:14.768000+00:00",
+    "side": "buy",
+    "price": 76960.08,
+    "amount": 6e-05
+  },
+  {
+    "trade_id": "4180784",
+    "exchange": "aster",
+    "timestamp": 1777324016135,
+    "iso_time": "2026-04-27T21:06:56.135000+00:00",
+    "side": "buy",
+    "price": 76899.21,
+    "amount": 0.08006
+  },
+  {
+    "trade_id": "4180785",
+    "exchange": "aster",
+    "timestamp": 1777324016230,
+    "iso_time": "2026-04-27T21:06:56.230000+00:00",
+    "side": "buy",
+    "price": 76899.21,
+    "amount": 0.08006
+  },
+  {
+    "trade_id": "4180786",
+    "exchange": "aster",
+    "timestamp": 1777324016327,
+    "iso_time": "2026-04-27T21:06:56.327000+00:00",
+    "side": "buy",
+    "price": 76899.21,
+    "amount": 0.08005
+  },
+  {
+    "trade_id": "4180787",
+    "exchange": "aster",
+    "timestamp": 1777324016423,
+    "iso_time": "2026-04-27T21:06:56.423000+00:00",
+    "side": "buy",
+    "price": 76899.21,
+    "amount": 0.08005
+  },
+  {
+    "trade_id": "4180788",
+    "exchange": "aster",
+    "timestamp": 1777324016519,
+    "iso_time": "2026-04-27T21:06:56.519000+00:00",
+    "side": "buy",
+    "price": 76899.21,
+    "amount": 0.05628
+  },
+  {
+    "trade_id": "4180789",
+    "exchange": "aster",
+    "timestamp": 1777324793930,
+    "iso_time": "2026-04-27T21:19:53.930000+00:00",
+    "side": "sell",
+    "price": 76899.64,
+    "amount": 0.0062
+  },
+  {
+    "trade_id": "4180790",
+    "exchange": "aster",
+    "timestamp": 1777324793930,
+    "iso_time": "2026-04-27T21:19:53.930000+00:00",
+    "side": "sell",
+    "price": 76899.63,
+    "amount": 0.00706
+  },
+  {
+    "trade_id": "4180791",
+    "exchange": "aster",
+    "timestamp": 1777324793941,
+    "iso_time": "2026-04-27T21:19:53.941000+00:00",
+    "side": "sell",
+    "price": 76888.58,
+    "amount": 0.00162
+  },
+  {
+    "trade_id": "4180792",
+    "exchange": "aster",
+    "timestamp": 1777324793941,
+    "iso_time": "2026-04-27T21:19:53.941000+00:00",
+    "side": "sell",
+    "price": 76885.21,
+    "amount": 0.02114
+  },
+  {
+    "trade_id": "4180793",
+    "exchange": "aster",
+    "timestamp": 1777324793941,
+    "iso_time": "2026-04-27T21:19:53.941000+00:00",
+    "side": "sell",
+    "price": 76884.21,
+    "amount": 0.01984
+  },
+  {
+    "trade_id": "4180794",
+    "exchange": "aster",
+    "timestamp": 1777324793941,
+    "iso_time": "2026-04-27T21:19:53.941000+00:00",
+    "side": "sell",
+    "price": 76882.02,
+    "amount": 0.01365
+  },
+  {
+    "trade_id": "4180795",
+    "exchange": "aster",
+    "timestamp": 1777325091384,
+    "iso_time": "2026-04-27T21:24:51.384000+00:00",
+    "side": "sell",
+    "price": 76883.39,
+    "amount": 0.00669
+  },
+  {
+    "trade_id": "4180796",
+    "exchange": "aster",
+    "timestamp": 1777325091384,
+    "iso_time": "2026-04-27T21:24:51.384000+00:00",
+    "side": "sell",
+    "price": 76870.91,
+    "amount": 0.00162
+  },
+  {
+    "trade_id": "4180797",
+    "exchange": "aster",
+    "timestamp": 1777325791884,
+    "iso_time": "2026-04-27T21:36:31.884000+00:00",
+    "side": "buy",
+    "price": 76960.08,
+    "amount": 0.00129
+  },
+  {
+    "trade_id": "4180798",
+    "exchange": "aster",
+    "timestamp": 1777326584516,
+    "iso_time": "2026-04-27T21:49:44.516000+00:00",
+    "side": "buy",
+    "price": 76899.55,
+    "amount": 0.00162
+  },
+  {
+    "trade_id": "4180799",
+    "exchange": "aster",
+    "timestamp": 1777326584516,
+    "iso_time": "2026-04-27T21:49:44.516000+00:00",
+    "side": "buy",
+    "price": 76904.3,
+    "amount": 0.00644
+  },
+  {
+    "trade_id": "4180800",
+    "exchange": "aster",
+    "timestamp": 1777326584516,
+    "iso_time": "2026-04-27T21:49:44.516000+00:00",
+    "side": "buy",
+    "price": 76911.81,
+    "amount": 0.01362
+  },
+  {
+    "trade_id": "4180801",
+    "exchange": "aster",
+    "timestamp": 1777326584516,
+    "iso_time": "2026-04-27T21:49:44.516000+00:00",
+    "side": "buy",
+    "price": 76912.46,
+    "amount": 0.006
+  },
+  {
+    "trade_id": "4180802",
+    "exchange": "aster",
+    "timestamp": 1777326584686,
+    "iso_time": "2026-04-27T21:49:44.686000+00:00",
+    "side": "buy",
+    "price": 76907.67,
+    "amount": 0.00162
+  },
+  {
+    "trade_id": "4180803",
+    "exchange": "aster",
+    "timestamp": 1777326656084,
+    "iso_time": "2026-04-27T21:50:56.084000+00:00",
+    "side": "buy",
+    "price": 76936.97,
+    "amount": 0.00616
+  },
+  {
+    "trade_id": "4180804",
+    "exchange": "aster",
+    "timestamp": 1777326656084,
+    "iso_time": "2026-04-27T21:50:56.084000+00:00",
+    "side": "buy",
+    "price": 76939.29,
+    "amount": 0.0199
+  },
+  {
+    "trade_id": "4180805",
+    "exchange": "aster",
+    "timestamp": 1777326656084,
+    "iso_time": "2026-04-27T21:50:56.084000+00:00",
+    "side": "buy",
+    "price": 76941.96,
+    "amount": 0.00695
+  },
+  {
+    "trade_id": "4180806",
+    "exchange": "aster",
+    "timestamp": 1777326656084,
+    "iso_time": "2026-04-27T21:50:56.084000+00:00",
+    "side": "buy",
+    "price": 76942.08,
+    "amount": 0.01363
+  },
+  {
+    "trade_id": "4180807",
+    "exchange": "aster",
+    "timestamp": 1777326997177,
+    "iso_time": "2026-04-27T21:56:37.177000+00:00",
+    "side": "buy",
+    "price": 76839.54,
+    "amount": 0.00061
+  },
+  {
+    "trade_id": "4180808",
+    "exchange": "aster",
+    "timestamp": 1777327010822,
+    "iso_time": "2026-04-27T21:56:50.822000+00:00",
+    "side": "sell",
+    "price": 76815.35,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "4180809",
+    "exchange": "aster",
+    "timestamp": 1777327200611,
+    "iso_time": "2026-04-27T22:00:00.611000+00:00",
+    "side": "buy",
+    "price": 76811.81,
+    "amount": 0.00162
+  },
+  {
+    "trade_id": "4180810",
+    "exchange": "aster",
+    "timestamp": 1777327200611,
+    "iso_time": "2026-04-27T22:00:00.611000+00:00",
+    "side": "buy",
+    "price": 76815.9,
+    "amount": 0.01366
+  },
+  {
+    "trade_id": "4180811",
+    "exchange": "aster",
+    "timestamp": 1777327200662,
+    "iso_time": "2026-04-27T22:00:00.662000+00:00",
+    "side": "buy",
+    "price": 76810.64,
+    "amount": 0.00611
+  },
+  {
+    "trade_id": "4180812",
+    "exchange": "aster",
+    "timestamp": 1777327561709,
+    "iso_time": "2026-04-27T22:06:01.709000+00:00",
+    "side": "buy",
+    "price": 76853.32,
+    "amount": 0.00626
+  },
+  {
+    "trade_id": "4180813",
+    "exchange": "aster",
+    "timestamp": 1777327561709,
+    "iso_time": "2026-04-27T22:06:01.709000+00:00",
+    "side": "buy",
+    "price": 76853.33,
+    "amount": 0.01992
+  }
+]

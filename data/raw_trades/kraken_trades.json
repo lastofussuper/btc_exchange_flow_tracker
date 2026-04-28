@@ -1,0 +1,1802 @@
+[
+  {
+    "trade_id": "11152771",
+    "exchange": "kraken",
+    "timestamp": 1777241384294,
+    "iso_time": "2026-04-26T22:09:44.294000+00:00",
+    "side": "buy",
+    "price": 78536.3,
+    "amount": 0.00053784
+  },
+  {
+    "trade_id": "11152772",
+    "exchange": "kraken",
+    "timestamp": 1777241423612,
+    "iso_time": "2026-04-26T22:10:23.612000+00:00",
+    "side": "sell",
+    "price": 78536.2,
+    "amount": 0.00025465
+  },
+  {
+    "trade_id": "11152773",
+    "exchange": "kraken",
+    "timestamp": 1777241426401,
+    "iso_time": "2026-04-26T22:10:26.401000+00:00",
+    "side": "sell",
+    "price": 78526.1,
+    "amount": 0.00025469
+  },
+  {
+    "trade_id": "11152774",
+    "exchange": "kraken",
+    "timestamp": 1777241430800,
+    "iso_time": "2026-04-26T22:10:30.800000+00:00",
+    "side": "sell",
+    "price": 78516.0,
+    "amount": 0.00025472
+  },
+  {
+    "trade_id": "11152775",
+    "exchange": "kraken",
+    "timestamp": 1777241430800,
+    "iso_time": "2026-04-26T22:10:30.800000+00:00",
+    "side": "sell",
+    "price": 78516.0,
+    "amount": 0.00152835
+  },
+  {
+    "trade_id": "11152776",
+    "exchange": "kraken",
+    "timestamp": 1777241444217,
+    "iso_time": "2026-04-26T22:10:44.217000+00:00",
+    "side": "sell",
+    "price": 78505.9,
+    "amount": 0.00025475
+  },
+  {
+    "trade_id": "11152777",
+    "exchange": "kraken",
+    "timestamp": 1777241555756,
+    "iso_time": "2026-04-26T22:12:35.756000+00:00",
+    "side": "buy",
+    "price": 78516.8,
+    "amount": 0.00025342
+  },
+  {
+    "trade_id": "11152778",
+    "exchange": "kraken",
+    "timestamp": 1777241579080,
+    "iso_time": "2026-04-26T22:12:59.080000+00:00",
+    "side": "buy",
+    "price": 78516.8,
+    "amount": 0.00127493
+  },
+  {
+    "trade_id": "11152779",
+    "exchange": "kraken",
+    "timestamp": 1777241579393,
+    "iso_time": "2026-04-26T22:12:59.393000+00:00",
+    "side": "buy",
+    "price": 78521.1,
+    "amount": 8.849e-05
+  },
+  {
+    "trade_id": "11152780",
+    "exchange": "kraken",
+    "timestamp": 1777241596448,
+    "iso_time": "2026-04-26T22:13:16.448000+00:00",
+    "side": "buy",
+    "price": 78521.1,
+    "amount": 0.00016626
+  },
+  {
+    "trade_id": "11152781",
+    "exchange": "kraken",
+    "timestamp": 1777241596448,
+    "iso_time": "2026-04-26T22:13:16.448000+00:00",
+    "side": "buy",
+    "price": 78531.2,
+    "amount": 0.00025472
+  },
+  {
+    "trade_id": "11152782",
+    "exchange": "kraken",
+    "timestamp": 1777241596448,
+    "iso_time": "2026-04-26T22:13:16.448000+00:00",
+    "side": "buy",
+    "price": 78541.3,
+    "amount": 6.4e-07
+  },
+  {
+    "trade_id": "11152783",
+    "exchange": "kraken",
+    "timestamp": 1777241596470,
+    "iso_time": "2026-04-26T22:13:16.470000+00:00",
+    "side": "buy",
+    "price": 78535.5,
+    "amount": 0.00042103
+  },
+  {
+    "trade_id": "11152784",
+    "exchange": "kraken",
+    "timestamp": 1777241596489,
+    "iso_time": "2026-04-26T22:13:16.489000+00:00",
+    "side": "buy",
+    "price": 78535.5,
+    "amount": 0.00042099
+  },
+  {
+    "trade_id": "11152785",
+    "exchange": "kraken",
+    "timestamp": 1777241664486,
+    "iso_time": "2026-04-26T22:14:24.486000+00:00",
+    "side": "buy",
+    "price": 78541.3,
+    "amount": 0.00025405
+  },
+  {
+    "trade_id": "11152786",
+    "exchange": "kraken",
+    "timestamp": 1777241667259,
+    "iso_time": "2026-04-26T22:14:27.259000+00:00",
+    "side": "sell",
+    "price": 78551.3,
+    "amount": 0.00211147
+  },
+  {
+    "trade_id": "11152787",
+    "exchange": "kraken",
+    "timestamp": 1777241667259,
+    "iso_time": "2026-04-26T22:14:27.259000+00:00",
+    "side": "sell",
+    "price": 78551.3,
+    "amount": 0.00169588
+  },
+  {
+    "trade_id": "11152788",
+    "exchange": "kraken",
+    "timestamp": 1777241671949,
+    "iso_time": "2026-04-26T22:14:31.949000+00:00",
+    "side": "sell",
+    "price": 78551.3,
+    "amount": 0.00506217
+  },
+  {
+    "trade_id": "11152789",
+    "exchange": "kraken",
+    "timestamp": 1777241718207,
+    "iso_time": "2026-04-26T22:15:18.207000+00:00",
+    "side": "buy",
+    "price": 78551.4,
+    "amount": 0.00025465
+  },
+  {
+    "trade_id": "11152790",
+    "exchange": "kraken",
+    "timestamp": 1777241718403,
+    "iso_time": "2026-04-26T22:15:18.403000+00:00",
+    "side": "buy",
+    "price": 78561.5,
+    "amount": 0.00025462
+  },
+  {
+    "trade_id": "11152791",
+    "exchange": "kraken",
+    "timestamp": 1777241719237,
+    "iso_time": "2026-04-26T22:15:19.237000+00:00",
+    "side": "buy",
+    "price": 78571.6,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "11152792",
+    "exchange": "kraken",
+    "timestamp": 1777241719772,
+    "iso_time": "2026-04-26T22:15:19.772000+00:00",
+    "side": "buy",
+    "price": 78571.6,
+    "amount": 0.00015459
+  },
+  {
+    "trade_id": "11152793",
+    "exchange": "kraken",
+    "timestamp": 1777241720553,
+    "iso_time": "2026-04-26T22:15:20.553000+00:00",
+    "side": "buy",
+    "price": 78581.7,
+    "amount": 0.00025502
+  },
+  {
+    "trade_id": "11152794",
+    "exchange": "kraken",
+    "timestamp": 1777241720553,
+    "iso_time": "2026-04-26T22:15:20.553000+00:00",
+    "side": "buy",
+    "price": 78582.5,
+    "amount": 0.00152707
+  },
+  {
+    "trade_id": "11152795",
+    "exchange": "kraken",
+    "timestamp": 1777241721596,
+    "iso_time": "2026-04-26T22:15:21.596000+00:00",
+    "side": "buy",
+    "price": 78589.6,
+    "amount": 0.0008
+  },
+  {
+    "trade_id": "11152796",
+    "exchange": "kraken",
+    "timestamp": 1777241721596,
+    "iso_time": "2026-04-26T22:15:21.596000+00:00",
+    "side": "buy",
+    "price": 78589.6,
+    "amount": 0.001
+  },
+  {
+    "trade_id": "11152797",
+    "exchange": "kraken",
+    "timestamp": 1777241721596,
+    "iso_time": "2026-04-26T22:15:21.596000+00:00",
+    "side": "buy",
+    "price": 78589.6,
+    "amount": 0.0036
+  },
+  {
+    "trade_id": "11152798",
+    "exchange": "kraken",
+    "timestamp": 1777241721600,
+    "iso_time": "2026-04-26T22:15:21.600000+00:00",
+    "side": "buy",
+    "price": 78591.8,
+    "amount": 0.00025452
+  },
+  {
+    "trade_id": "11152799",
+    "exchange": "kraken",
+    "timestamp": 1777241721665,
+    "iso_time": "2026-04-26T22:15:21.665000+00:00",
+    "side": "buy",
+    "price": 78601.9,
+    "amount": 0.00025449
+  },
+  {
+    "trade_id": "11152800",
+    "exchange": "kraken",
+    "timestamp": 1777241723638,
+    "iso_time": "2026-04-26T22:15:23.638000+00:00",
+    "side": "buy",
+    "price": 78612.0,
+    "amount": 0.00025446
+  },
+  {
+    "trade_id": "11152801",
+    "exchange": "kraken",
+    "timestamp": 1777241723675,
+    "iso_time": "2026-04-26T22:15:23.675000+00:00",
+    "side": "buy",
+    "price": 78622.1,
+    "amount": 0.00025443
+  },
+  {
+    "trade_id": "11152802",
+    "exchange": "kraken",
+    "timestamp": 1777241723682,
+    "iso_time": "2026-04-26T22:15:23.682000+00:00",
+    "side": "buy",
+    "price": 78632.2,
+    "amount": 0.0003813
+  },
+  {
+    "trade_id": "11152803",
+    "exchange": "kraken",
+    "timestamp": 1777241723749,
+    "iso_time": "2026-04-26T22:15:23.749000+00:00",
+    "side": "buy",
+    "price": 78641.1,
+    "amount": 0.65463773
+  },
+  {
+    "trade_id": "11152804",
+    "exchange": "kraken",
+    "timestamp": 1777241723792,
+    "iso_time": "2026-04-26T22:15:23.792000+00:00",
+    "side": "buy",
+    "price": 78641.1,
+    "amount": 0.00297499
+  },
+  {
+    "trade_id": "11152805",
+    "exchange": "kraken",
+    "timestamp": 1777241724237,
+    "iso_time": "2026-04-26T22:15:24.237000+00:00",
+    "side": "buy",
+    "price": 78652.4,
+    "amount": 0.00025433
+  },
+  {
+    "trade_id": "11152806",
+    "exchange": "kraken",
+    "timestamp": 1777241725827,
+    "iso_time": "2026-04-26T22:15:25.827000+00:00",
+    "side": "buy",
+    "price": 78662.5,
+    "amount": 0.00025429
+  },
+  {
+    "trade_id": "11152807",
+    "exchange": "kraken",
+    "timestamp": 1777241726791,
+    "iso_time": "2026-04-26T22:15:26.791000+00:00",
+    "side": "buy",
+    "price": 78672.6,
+    "amount": 0.0001
+  },
+  {
+    "trade_id": "11152808",
+    "exchange": "kraken",
+    "timestamp": 1777241726930,
+    "iso_time": "2026-04-26T22:15:26.930000+00:00",
+    "side": "buy",
+    "price": 78672.6,
+    "amount": 0.00015426
+  },
+  {
+    "trade_id": "11152809",
+    "exchange": "kraken",
+    "timestamp": 1777241726982,
+    "iso_time": "2026-04-26T22:15:26.982000+00:00",
+    "side": "buy",
+    "price": 78682.7,
+    "amount": 0.00025423
+  },
+  {
+    "trade_id": "11152810",
+    "exchange": "kraken",
+    "timestamp": 1777241727609,
+    "iso_time": "2026-04-26T22:15:27.609000+00:00",
+    "side": "buy",
+    "price": 78692.8,
+    "amount": 0.0002542
+  },
+  {
+    "trade_id": "11152811",
+    "exchange": "kraken",
+    "timestamp": 1777241727782,
+    "iso_time": "2026-04-26T22:15:27.782000+00:00",
+    "side": "buy",
+    "price": 78702.9,
+    "amount": 0.00025416
+  },
+  {
+    "trade_id": "11152812",
+    "exchange": "kraken",
+    "timestamp": 1777241727812,
+    "iso_time": "2026-04-26T22:15:27.812000+00:00",
+    "side": "sell",
+    "price": 78712.9,
+    "amount": 0.00210714
+  },
+  {
+    "trade_id": "11152813",
+    "exchange": "kraken",
+    "timestamp": 1777241727812,
+    "iso_time": "2026-04-26T22:15:27.812000+00:00",
+    "side": "sell",
+    "price": 78712.9,
+    "amount": 0.00268181
+  },
+  {
+    "trade_id": "11152814",
+    "exchange": "kraken",
+    "timestamp": 1777241727846,
+    "iso_time": "2026-04-26T22:15:27.846000+00:00",
+    "side": "buy",
+    "price": 78713.0,
+    "amount": 0.00025413
+  },
+  {
+    "trade_id": "11152815",
+    "exchange": "kraken",
+    "timestamp": 1777241727908,
+    "iso_time": "2026-04-26T22:15:27.908000+00:00",
+    "side": "buy",
+    "price": 78723.1,
+    "amount": 0.0002541
+  },
+  {
+    "trade_id": "11152816",
+    "exchange": "kraken",
+    "timestamp": 1777241727946,
+    "iso_time": "2026-04-26T22:15:27.946000+00:00",
+    "side": "buy",
+    "price": 78733.2,
+    "amount": 0.00025407
+  },
+  {
+    "trade_id": "11152817",
+    "exchange": "kraken",
+    "timestamp": 1777241727946,
+    "iso_time": "2026-04-26T22:15:27.946000+00:00",
+    "side": "buy",
+    "price": 78737.4,
+    "amount": 0.00031055
+  },
+  {
+    "trade_id": "11152818",
+    "exchange": "kraken",
+    "timestamp": 1777241728034,
+    "iso_time": "2026-04-26T22:15:28.034000+00:00",
+    "side": "buy",
+    "price": 78743.3,
+    "amount": 0.00025403
+  },
+  {
+    "trade_id": "11152819",
+    "exchange": "kraken",
+    "timestamp": 1777241728309,
+    "iso_time": "2026-04-26T22:15:28.309000+00:00",
+    "side": "buy",
+    "price": 78753.4,
+    "amount": 0.000254
+  },
+  {
+    "trade_id": "11152820",
+    "exchange": "kraken",
+    "timestamp": 1777241728407,
+    "iso_time": "2026-04-26T22:15:28.407000+00:00",
+    "side": "buy",
+    "price": 78763.5,
+    "amount": 0.00025397
+  },
+  {
+    "trade_id": "11152821",
+    "exchange": "kraken",
+    "timestamp": 1777241728614,
+    "iso_time": "2026-04-26T22:15:28.614000+00:00",
+    "side": "buy",
+    "price": 78773.6,
+    "amount": 0.0002539
+  },
+  {
+    "trade_id": "11152822",
+    "exchange": "kraken",
+    "timestamp": 1777241728672,
+    "iso_time": "2026-04-26T22:15:28.672000+00:00",
+    "side": "buy",
+    "price": 78783.7,
+    "amount": 0.00025387
+  },
+  {
+    "trade_id": "11152823",
+    "exchange": "kraken",
+    "timestamp": 1777241728716,
+    "iso_time": "2026-04-26T22:15:28.716000+00:00",
+    "side": "sell",
+    "price": 78793.7,
+    "amount": 0.00210497
+  },
+  {
+    "trade_id": "11152824",
+    "exchange": "kraken",
+    "timestamp": 1777241728716,
+    "iso_time": "2026-04-26T22:15:28.716000+00:00",
+    "side": "sell",
+    "price": 78793.7,
+    "amount": 0.00453744
+  },
+  {
+    "trade_id": "11152825",
+    "exchange": "kraken",
+    "timestamp": 1777241728886,
+    "iso_time": "2026-04-26T22:15:28.886000+00:00",
+    "side": "buy",
+    "price": 78793.8,
+    "amount": 0.00025387
+  },
+  {
+    "trade_id": "11152826",
+    "exchange": "kraken",
+    "timestamp": 1777241728901,
+    "iso_time": "2026-04-26T22:15:28.901000+00:00",
+    "side": "sell",
+    "price": 78803.8,
+    "amount": 0.0021047
+  },
+  {
+    "trade_id": "11152827",
+    "exchange": "kraken",
+    "timestamp": 1777241728901,
+    "iso_time": "2026-04-26T22:15:28.901000+00:00",
+    "side": "sell",
+    "price": 78803.8,
+    "amount": 0.00189613
+  },
+  {
+    "trade_id": "11152828",
+    "exchange": "kraken",
+    "timestamp": 1777241729023,
+    "iso_time": "2026-04-26T22:15:29.023000+00:00",
+    "side": "sell",
+    "price": 78803.8,
+    "amount": 0.0021047
+  },
+  {
+    "trade_id": "11152829",
+    "exchange": "kraken",
+    "timestamp": 1777241729023,
+    "iso_time": "2026-04-26T22:15:29.023000+00:00",
+    "side": "sell",
+    "price": 78803.8,
+    "amount": 0.0006905
+  },
+  {
+    "trade_id": "11152830",
+    "exchange": "kraken",
+    "timestamp": 1777241729091,
+    "iso_time": "2026-04-26T22:15:29.091000+00:00",
+    "side": "buy",
+    "price": 78803.9,
+    "amount": 0.00025384
+  },
+  {
+    "trade_id": "11152831",
+    "exchange": "kraken",
+    "timestamp": 1777241731887,
+    "iso_time": "2026-04-26T22:15:31.887000+00:00",
+    "side": "buy",
+    "price": 78812.7,
+    "amount": 0.0001806
+  },
+  {
+    "trade_id": "11152832",
+    "exchange": "kraken",
+    "timestamp": 1777241734762,
+    "iso_time": "2026-04-26T22:15:34.762000+00:00",
+    "side": "buy",
+    "price": 78814.0,
+    "amount": 0.00025381
+  },
+  {
+    "trade_id": "11152833",
+    "exchange": "kraken",
+    "timestamp": 1777241741043,
+    "iso_time": "2026-04-26T22:15:41.043000+00:00",
+    "side": "sell",
+    "price": 78788.7,
+    "amount": 0.00025384
+  },
+  {
+    "trade_id": "11152834",
+    "exchange": "kraken",
+    "timestamp": 1777241741301,
+    "iso_time": "2026-04-26T22:15:41.301000+00:00",
+    "side": "sell",
+    "price": 78778.6,
+    "amount": 0.00025387
+  },
+  {
+    "trade_id": "11152835",
+    "exchange": "kraken",
+    "timestamp": 1777241741301,
+    "iso_time": "2026-04-26T22:15:41.301000+00:00",
+    "side": "sell",
+    "price": 78778.6,
+    "amount": 0.00151613
+  },
+  {
+    "trade_id": "11152836",
+    "exchange": "kraken",
+    "timestamp": 1777241741301,
+    "iso_time": "2026-04-26T22:15:41.301000+00:00",
+    "side": "sell",
+    "price": 78778.6,
+    "amount": 7.12e-06
+  },
+  {
+    "trade_id": "11152837",
+    "exchange": "kraken",
+    "timestamp": 1777241741655,
+    "iso_time": "2026-04-26T22:15:41.655000+00:00",
+    "side": "sell",
+    "price": 78768.5,
+    "amount": 0.0002539
+  },
+  {
+    "trade_id": "11152838",
+    "exchange": "kraken",
+    "timestamp": 1777241742125,
+    "iso_time": "2026-04-26T22:15:42.125000+00:00",
+    "side": "sell",
+    "price": 78758.4,
+    "amount": 0.00025394
+  },
+  {
+    "trade_id": "11152839",
+    "exchange": "kraken",
+    "timestamp": 1777241742132,
+    "iso_time": "2026-04-26T22:15:42.132000+00:00",
+    "side": "sell",
+    "price": 78748.3,
+    "amount": 0.00025397
+  },
+  {
+    "trade_id": "11152840",
+    "exchange": "kraken",
+    "timestamp": 1777241748458,
+    "iso_time": "2026-04-26T22:15:48.458000+00:00",
+    "side": "buy",
+    "price": 78738.3,
+    "amount": 0.00083605
+  },
+  {
+    "trade_id": "11152841",
+    "exchange": "kraken",
+    "timestamp": 1777241748458,
+    "iso_time": "2026-04-26T22:15:48.458000+00:00",
+    "side": "buy",
+    "price": 78738.3,
+    "amount": 0.00512289
+  },
+  {
+    "trade_id": "11152842",
+    "exchange": "kraken",
+    "timestamp": 1777241750404,
+    "iso_time": "2026-04-26T22:15:50.404000+00:00",
+    "side": "sell",
+    "price": 78738.2,
+    "amount": 0.000254
+  },
+  {
+    "trade_id": "11152843",
+    "exchange": "kraken",
+    "timestamp": 1777241752210,
+    "iso_time": "2026-04-26T22:15:52.210000+00:00",
+    "side": "sell",
+    "price": 78728.1,
+    "amount": 0.00025403
+  },
+  {
+    "trade_id": "11152844",
+    "exchange": "kraken",
+    "timestamp": 1777241754097,
+    "iso_time": "2026-04-26T22:15:54.097000+00:00",
+    "side": "sell",
+    "price": 78718.0,
+    "amount": 0.00025407
+  },
+  {
+    "trade_id": "11152845",
+    "exchange": "kraken",
+    "timestamp": 1777241786419,
+    "iso_time": "2026-04-26T22:16:26.419000+00:00",
+    "side": "sell",
+    "price": 78707.9,
+    "amount": 0.0002541
+  },
+  {
+    "trade_id": "11152846",
+    "exchange": "kraken",
+    "timestamp": 1777241786419,
+    "iso_time": "2026-04-26T22:16:26.419000+00:00",
+    "side": "sell",
+    "price": 78707.9,
+    "amount": 0.00152462
+  },
+  {
+    "trade_id": "11152847",
+    "exchange": "kraken",
+    "timestamp": 1777241791065,
+    "iso_time": "2026-04-26T22:16:31.065000+00:00",
+    "side": "buy",
+    "price": 78708.7,
+    "amount": 0.00152462
+  },
+  {
+    "trade_id": "11152848",
+    "exchange": "kraken",
+    "timestamp": 1777241792551,
+    "iso_time": "2026-04-26T22:16:32.551000+00:00",
+    "side": "buy",
+    "price": 78723.1,
+    "amount": 0.00011079
+  },
+  {
+    "trade_id": "11152849",
+    "exchange": "kraken",
+    "timestamp": 1777241808688,
+    "iso_time": "2026-04-26T22:16:48.688000+00:00",
+    "side": "buy",
+    "price": 78723.1,
+    "amount": 0.00014331
+  },
+  {
+    "trade_id": "11152850",
+    "exchange": "kraken",
+    "timestamp": 1777241863031,
+    "iso_time": "2026-04-26T22:17:43.031000+00:00",
+    "side": "sell",
+    "price": 78707.9,
+    "amount": 0.0002541
+  },
+  {
+    "trade_id": "11152851",
+    "exchange": "kraken",
+    "timestamp": 1777241863031,
+    "iso_time": "2026-04-26T22:17:43.031000+00:00",
+    "side": "sell",
+    "price": 78707.9,
+    "amount": 0.00152462
+  },
+  {
+    "trade_id": "11152852",
+    "exchange": "kraken",
+    "timestamp": 1777241863234,
+    "iso_time": "2026-04-26T22:17:43.234000+00:00",
+    "side": "sell",
+    "price": 78697.8,
+    "amount": 0.00025413
+  },
+  {
+    "trade_id": "11152853",
+    "exchange": "kraken",
+    "timestamp": 1777241863246,
+    "iso_time": "2026-04-26T22:17:43.246000+00:00",
+    "side": "sell",
+    "price": 78689.6,
+    "amount": 0.012
+  },
+  {
+    "trade_id": "11152854",
+    "exchange": "kraken",
+    "timestamp": 1777241864898,
+    "iso_time": "2026-04-26T22:17:44.898000+00:00",
+    "side": "sell",
+    "price": 78687.7,
+    "amount": 0.00025416
+  },
+  {
+    "trade_id": "11152855",
+    "exchange": "kraken",
+    "timestamp": 1777241865905,
+    "iso_time": "2026-04-26T22:17:45.905000+00:00",
+    "side": "sell",
+    "price": 78677.6,
+    "amount": 0.0002542
+  },
+  {
+    "trade_id": "11152856",
+    "exchange": "kraken",
+    "timestamp": 1777241875118,
+    "iso_time": "2026-04-26T22:17:55.118000+00:00",
+    "side": "sell",
+    "price": 78667.5,
+    "amount": 0.00025423
+  },
+  {
+    "trade_id": "11152857",
+    "exchange": "kraken",
+    "timestamp": 1777241928617,
+    "iso_time": "2026-04-26T22:18:48.617000+00:00",
+    "side": "buy",
+    "price": 78675.4,
+    "amount": 0.0007
+  },
+  {
+    "trade_id": "11152858",
+    "exchange": "kraken",
+    "timestamp": 1777241955315,
+    "iso_time": "2026-04-26T22:19:15.315000+00:00",
+    "side": "buy",
+    "price": 78692.8,
+    "amount": 0.0002542
+  },
+  {
+    "trade_id": "11152859",
+    "exchange": "kraken",
+    "timestamp": 1777241955315,
+    "iso_time": "2026-04-26T22:19:15.315000+00:00",
+    "side": "buy",
+    "price": 78693.2,
+    "amount": 0.0062
+  },
+  {
+    "trade_id": "11152860",
+    "exchange": "kraken",
+    "timestamp": 1777241955315,
+    "iso_time": "2026-04-26T22:19:15.315000+00:00",
+    "side": "buy",
+    "price": 78693.2,
+    "amount": 0.0011
+  },
+  {
+    "trade_id": "11152861",
+    "exchange": "kraken",
+    "timestamp": 1777241990663,
+    "iso_time": "2026-04-26T22:19:50.663000+00:00",
+    "side": "buy",
+    "price": 78702.9,
+    "amount": 0.00025416
+  },
+  {
+    "trade_id": "11152862",
+    "exchange": "kraken",
+    "timestamp": 1777241990663,
+    "iso_time": "2026-04-26T22:19:50.663000+00:00",
+    "side": "buy",
+    "price": 78708.7,
+    "amount": 0.00152462
+  },
+  {
+    "trade_id": "11152863",
+    "exchange": "kraken",
+    "timestamp": 1777241990663,
+    "iso_time": "2026-04-26T22:19:50.663000+00:00",
+    "side": "buy",
+    "price": 78713.0,
+    "amount": 0.00025413
+  },
+  {
+    "trade_id": "11152864",
+    "exchange": "kraken",
+    "timestamp": 1777241990721,
+    "iso_time": "2026-04-26T22:19:50.721000+00:00",
+    "side": "buy",
+    "price": 78723.1,
+    "amount": 0.0002541
+  },
+  {
+    "trade_id": "11152865",
+    "exchange": "kraken",
+    "timestamp": 1777241990721,
+    "iso_time": "2026-04-26T22:19:50.721000+00:00",
+    "side": "buy",
+    "price": 78723.1,
+    "amount": 0.00131622
+  },
+  {
+    "trade_id": "11152866",
+    "exchange": "kraken",
+    "timestamp": 1777242048324,
+    "iso_time": "2026-04-26T22:20:48.324000+00:00",
+    "side": "buy",
+    "price": 78733.2,
+    "amount": 0.00025407
+  },
+  {
+    "trade_id": "11152867",
+    "exchange": "kraken",
+    "timestamp": 1777242048331,
+    "iso_time": "2026-04-26T22:20:48.331000+00:00",
+    "side": "buy",
+    "price": 78737.4,
+    "amount": 0.0012
+  },
+  {
+    "trade_id": "11152868",
+    "exchange": "kraken",
+    "timestamp": 1777242050992,
+    "iso_time": "2026-04-26T22:20:50.992000+00:00",
+    "side": "buy",
+    "price": 78743.3,
+    "amount": 0.00025403
+  },
+  {
+    "trade_id": "11152869",
+    "exchange": "kraken",
+    "timestamp": 1777242050992,
+    "iso_time": "2026-04-26T22:20:50.992000+00:00",
+    "side": "buy",
+    "price": 78745.3,
+    "amount": 0.00110881
+  },
+  {
+    "trade_id": "11152870",
+    "exchange": "kraken",
+    "timestamp": 1777242063120,
+    "iso_time": "2026-04-26T22:21:03.120000+00:00",
+    "side": "sell",
+    "price": 78718.0,
+    "amount": 0.00025407
+  },
+  {
+    "trade_id": "11152871",
+    "exchange": "kraken",
+    "timestamp": 1777242132426,
+    "iso_time": "2026-04-26T22:22:12.426000+00:00",
+    "side": "buy",
+    "price": 78733.2,
+    "amount": 0.00025407
+  },
+  {
+    "trade_id": "11152872",
+    "exchange": "kraken",
+    "timestamp": 1777242140685,
+    "iso_time": "2026-04-26T22:22:20.685000+00:00",
+    "side": "buy",
+    "price": 78745.3,
+    "amount": 0.00209119
+  },
+  {
+    "trade_id": "11152873",
+    "exchange": "kraken",
+    "timestamp": 1777242140685,
+    "iso_time": "2026-04-26T22:22:20.685000+00:00",
+    "side": "buy",
+    "price": 78745.4,
+    "amount": 0.0042
+  },
+  {
+    "trade_id": "11152874",
+    "exchange": "kraken",
+    "timestamp": 1777242182699,
+    "iso_time": "2026-04-26T22:23:02.699000+00:00",
+    "side": "buy",
+    "price": 78741.6,
+    "amount": 6.31e-05
+  },
+  {
+    "trade_id": "11152875",
+    "exchange": "kraken",
+    "timestamp": 1777242206645,
+    "iso_time": "2026-04-26T22:23:26.645000+00:00",
+    "side": "sell",
+    "price": 78728.1,
+    "amount": 0.00025403
+  },
+  {
+    "trade_id": "11152876",
+    "exchange": "kraken",
+    "timestamp": 1777242206651,
+    "iso_time": "2026-04-26T22:23:26.651000+00:00",
+    "side": "sell",
+    "price": 78718.0,
+    "amount": 0.00025407
+  },
+  {
+    "trade_id": "11152877",
+    "exchange": "kraken",
+    "timestamp": 1777242206702,
+    "iso_time": "2026-04-26T22:23:26.702000+00:00",
+    "side": "sell",
+    "price": 78707.9,
+    "amount": 0.0002541
+  },
+  {
+    "trade_id": "11152878",
+    "exchange": "kraken",
+    "timestamp": 1777242232501,
+    "iso_time": "2026-04-26T22:23:52.501000+00:00",
+    "side": "sell",
+    "price": 78697.8,
+    "amount": 0.00025413
+  },
+  {
+    "trade_id": "11152879",
+    "exchange": "kraken",
+    "timestamp": 1777242232501,
+    "iso_time": "2026-04-26T22:23:52.501000+00:00",
+    "side": "sell",
+    "price": 78697.8,
+    "amount": 0.00152482
+  },
+  {
+    "trade_id": "11152880",
+    "exchange": "kraken",
+    "timestamp": 1777242243542,
+    "iso_time": "2026-04-26T22:24:03.542000+00:00",
+    "side": "sell",
+    "price": 78687.7,
+    "amount": 0.00025416
+  },
+  {
+    "trade_id": "11152881",
+    "exchange": "kraken",
+    "timestamp": 1777242253073,
+    "iso_time": "2026-04-26T22:24:13.073000+00:00",
+    "side": "buy",
+    "price": 78679.6,
+    "amount": 0.00127076
+  },
+  {
+    "trade_id": "11152882",
+    "exchange": "kraken",
+    "timestamp": 1777242340446,
+    "iso_time": "2026-04-26T22:25:40.446000+00:00",
+    "side": "sell",
+    "price": 78677.6,
+    "amount": 0.0002542
+  },
+  {
+    "trade_id": "11152883",
+    "exchange": "kraken",
+    "timestamp": 1777242340446,
+    "iso_time": "2026-04-26T22:25:40.446000+00:00",
+    "side": "sell",
+    "price": 78667.5,
+    "amount": 0.00025423
+  },
+  {
+    "trade_id": "11152884",
+    "exchange": "kraken",
+    "timestamp": 1777242340446,
+    "iso_time": "2026-04-26T22:25:40.446000+00:00",
+    "side": "sell",
+    "price": 78657.4,
+    "amount": 0.00025426
+  },
+  {
+    "trade_id": "11152885",
+    "exchange": "kraken",
+    "timestamp": 1777242340446,
+    "iso_time": "2026-04-26T22:25:40.446000+00:00",
+    "side": "sell",
+    "price": 78655.4,
+    "amount": 0.0099
+  },
+  {
+    "trade_id": "11152886",
+    "exchange": "kraken",
+    "timestamp": 1777242340446,
+    "iso_time": "2026-04-26T22:25:40.446000+00:00",
+    "side": "sell",
+    "price": 78655.4,
+    "amount": 0.00733731
+  },
+  {
+    "trade_id": "11152887",
+    "exchange": "kraken",
+    "timestamp": 1777242351018,
+    "iso_time": "2026-04-26T22:25:51.018000+00:00",
+    "side": "sell",
+    "price": 78661.4,
+    "amount": 0.00544785
+  },
+  {
+    "trade_id": "11152888",
+    "exchange": "kraken",
+    "timestamp": 1777242378750,
+    "iso_time": "2026-04-26T22:26:18.750000+00:00",
+    "side": "sell",
+    "price": 78655.4,
+    "amount": 0.00076269
+  },
+  {
+    "trade_id": "11152889",
+    "exchange": "kraken",
+    "timestamp": 1777242387068,
+    "iso_time": "2026-04-26T22:26:27.068000+00:00",
+    "side": "sell",
+    "price": 78663.2,
+    "amount": 0.01271242
+  },
+  {
+    "trade_id": "11152890",
+    "exchange": "kraken",
+    "timestamp": 1777242491101,
+    "iso_time": "2026-04-26T22:28:11.101000+00:00",
+    "side": "sell",
+    "price": 78663.1,
+    "amount": 0.02402137
+  },
+  {
+    "trade_id": "11152891",
+    "exchange": "kraken",
+    "timestamp": 1777242492739,
+    "iso_time": "2026-04-26T22:28:12.739000+00:00",
+    "side": "sell",
+    "price": 78652.7,
+    "amount": 0.127
+  },
+  {
+    "trade_id": "11152892",
+    "exchange": "kraken",
+    "timestamp": 1777242495233,
+    "iso_time": "2026-04-26T22:28:15.233000+00:00",
+    "side": "sell",
+    "price": 78652.6,
+    "amount": 0.127
+  },
+  {
+    "trade_id": "11152893",
+    "exchange": "kraken",
+    "timestamp": 1777242498776,
+    "iso_time": "2026-04-26T22:28:18.776000+00:00",
+    "side": "sell",
+    "price": 78654.8,
+    "amount": 0.00025455
+  },
+  {
+    "trade_id": "11152894",
+    "exchange": "kraken",
+    "timestamp": 1777242503263,
+    "iso_time": "2026-04-26T22:28:23.263000+00:00",
+    "side": "sell",
+    "price": 78647.3,
+    "amount": 0.00025429
+  },
+  {
+    "trade_id": "11152895",
+    "exchange": "kraken",
+    "timestamp": 1777242513220,
+    "iso_time": "2026-04-26T22:28:33.220000+00:00",
+    "side": "sell",
+    "price": 78637.2,
+    "amount": 0.00025433
+  },
+  {
+    "trade_id": "11152896",
+    "exchange": "kraken",
+    "timestamp": 1777242517104,
+    "iso_time": "2026-04-26T22:28:37.104000+00:00",
+    "side": "sell",
+    "price": 78627.1,
+    "amount": 0.00025436
+  },
+  {
+    "trade_id": "11152897",
+    "exchange": "kraken",
+    "timestamp": 1777242517104,
+    "iso_time": "2026-04-26T22:28:37.104000+00:00",
+    "side": "sell",
+    "price": 78627.1,
+    "amount": 0.00152619
+  },
+  {
+    "trade_id": "11152898",
+    "exchange": "kraken",
+    "timestamp": 1777242517284,
+    "iso_time": "2026-04-26T22:28:37.284000+00:00",
+    "side": "sell",
+    "price": 78617.0,
+    "amount": 0.00025439
+  },
+  {
+    "trade_id": "11152899",
+    "exchange": "kraken",
+    "timestamp": 1777242519514,
+    "iso_time": "2026-04-26T22:28:39.514000+00:00",
+    "side": "sell",
+    "price": 78606.9,
+    "amount": 0.00025443
+  },
+  {
+    "trade_id": "11152900",
+    "exchange": "kraken",
+    "timestamp": 1777242519514,
+    "iso_time": "2026-04-26T22:28:39.514000+00:00",
+    "side": "sell",
+    "price": 78596.8,
+    "amount": 0.00025446
+  },
+  {
+    "trade_id": "11152901",
+    "exchange": "kraken",
+    "timestamp": 1777242520844,
+    "iso_time": "2026-04-26T22:28:40.844000+00:00",
+    "side": "sell",
+    "price": 78586.7,
+    "amount": 0.00025449
+  },
+  {
+    "trade_id": "11152902",
+    "exchange": "kraken",
+    "timestamp": 1777242526536,
+    "iso_time": "2026-04-26T22:28:46.536000+00:00",
+    "side": "sell",
+    "price": 78576.6,
+    "amount": 0.00025452
+  },
+  {
+    "trade_id": "11152903",
+    "exchange": "kraken",
+    "timestamp": 1777242526536,
+    "iso_time": "2026-04-26T22:28:46.536000+00:00",
+    "side": "sell",
+    "price": 78566.5,
+    "amount": 0.00025456
+  },
+  {
+    "trade_id": "11152904",
+    "exchange": "kraken",
+    "timestamp": 1777242530671,
+    "iso_time": "2026-04-26T22:28:50.671000+00:00",
+    "side": "sell",
+    "price": 78563.3,
+    "amount": 0.00087928
+  },
+  {
+    "trade_id": "11152905",
+    "exchange": "kraken",
+    "timestamp": 1777242532294,
+    "iso_time": "2026-04-26T22:28:52.294000+00:00",
+    "side": "sell",
+    "price": 78563.3,
+    "amount": 0.001
+  },
+  {
+    "trade_id": "11152906",
+    "exchange": "kraken",
+    "timestamp": 1777242553962,
+    "iso_time": "2026-04-26T22:29:13.962000+00:00",
+    "side": "sell",
+    "price": 78563.3,
+    "amount": 0.00052743
+  },
+  {
+    "trade_id": "11152907",
+    "exchange": "kraken",
+    "timestamp": 1777242567210,
+    "iso_time": "2026-04-26T22:29:27.210000+00:00",
+    "side": "sell",
+    "price": 78556.4,
+    "amount": 0.00025459
+  },
+  {
+    "trade_id": "11152908",
+    "exchange": "kraken",
+    "timestamp": 1777242567210,
+    "iso_time": "2026-04-26T22:29:27.210000+00:00",
+    "side": "sell",
+    "price": 78546.3,
+    "amount": 0.00025462
+  },
+  {
+    "trade_id": "11152909",
+    "exchange": "kraken",
+    "timestamp": 1777242567210,
+    "iso_time": "2026-04-26T22:29:27.210000+00:00",
+    "side": "sell",
+    "price": 78536.2,
+    "amount": 0.00025465
+  },
+  {
+    "trade_id": "11152910",
+    "exchange": "kraken",
+    "timestamp": 1777242567210,
+    "iso_time": "2026-04-26T22:29:27.210000+00:00",
+    "side": "sell",
+    "price": 78531.4,
+    "amount": 0.12730881
+  },
+  {
+    "trade_id": "11152911",
+    "exchange": "kraken",
+    "timestamp": 1777242570849,
+    "iso_time": "2026-04-26T22:29:30.849000+00:00",
+    "side": "sell",
+    "price": 78526.1,
+    "amount": 0.00025469
+  },
+  {
+    "trade_id": "11152912",
+    "exchange": "kraken",
+    "timestamp": 1777242570849,
+    "iso_time": "2026-04-26T22:29:30.849000+00:00",
+    "side": "sell",
+    "price": 78526.1,
+    "amount": 0.00807976
+  },
+  {
+    "trade_id": "11152913",
+    "exchange": "kraken",
+    "timestamp": 1777242570849,
+    "iso_time": "2026-04-26T22:29:30.849000+00:00",
+    "side": "sell",
+    "price": 78525.9,
+    "amount": 0.01896378
+  },
+  {
+    "trade_id": "11152914",
+    "exchange": "kraken",
+    "timestamp": 1777242575807,
+    "iso_time": "2026-04-26T22:29:35.807000+00:00",
+    "side": "sell",
+    "price": 78516.0,
+    "amount": 0.00025472
+  },
+  {
+    "trade_id": "11152915",
+    "exchange": "kraken",
+    "timestamp": 1777242629384,
+    "iso_time": "2026-04-26T22:30:29.384000+00:00",
+    "side": "sell",
+    "price": 78505.9,
+    "amount": 0.00025475
+  },
+  {
+    "trade_id": "11152916",
+    "exchange": "kraken",
+    "timestamp": 1777242630052,
+    "iso_time": "2026-04-26T22:30:30.052000+00:00",
+    "side": "buy",
+    "price": 78495.9,
+    "amount": 0.0012467
+  },
+  {
+    "trade_id": "11152917",
+    "exchange": "kraken",
+    "timestamp": 1777242630052,
+    "iso_time": "2026-04-26T22:30:30.052000+00:00",
+    "side": "buy",
+    "price": 78495.9,
+    "amount": 0.0025533
+  },
+  {
+    "trade_id": "11152918",
+    "exchange": "kraken",
+    "timestamp": 1777242637968,
+    "iso_time": "2026-04-26T22:30:37.968000+00:00",
+    "side": "buy",
+    "price": 78495.9,
+    "amount": 0.0038
+  },
+  {
+    "trade_id": "11152919",
+    "exchange": "kraken",
+    "timestamp": 1777242639053,
+    "iso_time": "2026-04-26T22:30:39.053000+00:00",
+    "side": "sell",
+    "price": 78495.8,
+    "amount": 0.00025479
+  },
+  {
+    "trade_id": "11152920",
+    "exchange": "kraken",
+    "timestamp": 1777242639053,
+    "iso_time": "2026-04-26T22:30:39.053000+00:00",
+    "side": "sell",
+    "price": 78495.8,
+    "amount": 0.00152874
+  },
+  {
+    "trade_id": "11152921",
+    "exchange": "kraken",
+    "timestamp": 1777242650307,
+    "iso_time": "2026-04-26T22:30:50.307000+00:00",
+    "side": "sell",
+    "price": 78485.7,
+    "amount": 0.00025482
+  },
+  {
+    "trade_id": "11152922",
+    "exchange": "kraken",
+    "timestamp": 1777242650307,
+    "iso_time": "2026-04-26T22:30:50.307000+00:00",
+    "side": "sell",
+    "price": 78481.1,
+    "amount": 0.00025423
+  },
+  {
+    "trade_id": "11152923",
+    "exchange": "kraken",
+    "timestamp": 1777242658037,
+    "iso_time": "2026-04-26T22:30:58.037000+00:00",
+    "side": "sell",
+    "price": 78475.6,
+    "amount": 0.00025485
+  },
+  {
+    "trade_id": "11152924",
+    "exchange": "kraken",
+    "timestamp": 1777242662537,
+    "iso_time": "2026-04-26T22:31:02.537000+00:00",
+    "side": "sell",
+    "price": 78465.5,
+    "amount": 0.00025488
+  },
+  {
+    "trade_id": "11152925",
+    "exchange": "kraken",
+    "timestamp": 1777242665536,
+    "iso_time": "2026-04-26T22:31:05.536000+00:00",
+    "side": "sell",
+    "price": 78455.4,
+    "amount": 0.00025492
+  },
+  {
+    "trade_id": "11152926",
+    "exchange": "kraken",
+    "timestamp": 1777242668240,
+    "iso_time": "2026-04-26T22:31:08.240000+00:00",
+    "side": "sell",
+    "price": 78445.3,
+    "amount": 0.00025495
+  },
+  {
+    "trade_id": "11152927",
+    "exchange": "kraken",
+    "timestamp": 1777242677093,
+    "iso_time": "2026-04-26T22:31:17.093000+00:00",
+    "side": "sell",
+    "price": 78435.2,
+    "amount": 0.00025498
+  },
+  {
+    "trade_id": "11152928",
+    "exchange": "kraken",
+    "timestamp": 1777242677866,
+    "iso_time": "2026-04-26T22:31:17.866000+00:00",
+    "side": "buy",
+    "price": 78425.2,
+    "amount": 0.0012197
+  },
+  {
+    "trade_id": "11152929",
+    "exchange": "kraken",
+    "timestamp": 1777242677866,
+    "iso_time": "2026-04-26T22:31:17.866000+00:00",
+    "side": "buy",
+    "price": 78427.5,
+    "amount": 0.01083354
+  },
+  {
+    "trade_id": "11152930",
+    "exchange": "kraken",
+    "timestamp": 1777242677870,
+    "iso_time": "2026-04-26T22:31:17.870000+00:00",
+    "side": "buy",
+    "price": 78427.5,
+    "amount": 0.00446256
+  },
+  {
+    "trade_id": "11152931",
+    "exchange": "kraken",
+    "timestamp": 1777242677949,
+    "iso_time": "2026-04-26T22:31:17.949000+00:00",
+    "side": "sell",
+    "price": 78431.1,
+    "amount": 0.00127075
+  },
+  {
+    "trade_id": "11152932",
+    "exchange": "kraken",
+    "timestamp": 1777242704181,
+    "iso_time": "2026-04-26T22:31:44.181000+00:00",
+    "side": "buy",
+    "price": 78447.0,
+    "amount": 0.00110934
+  },
+  {
+    "trade_id": "11152933",
+    "exchange": "kraken",
+    "timestamp": 1777242757972,
+    "iso_time": "2026-04-26T22:32:37.972000+00:00",
+    "side": "sell",
+    "price": 78435.2,
+    "amount": 0.00025498
+  },
+  {
+    "trade_id": "11152934",
+    "exchange": "kraken",
+    "timestamp": 1777242759686,
+    "iso_time": "2026-04-26T22:32:39.686000+00:00",
+    "side": "sell",
+    "price": 78425.1,
+    "amount": 0.00025502
+  },
+  {
+    "trade_id": "11152935",
+    "exchange": "kraken",
+    "timestamp": 1777242759686,
+    "iso_time": "2026-04-26T22:32:39.686000+00:00",
+    "side": "sell",
+    "price": 78425.1,
+    "amount": 0.00153012
+  },
+  {
+    "trade_id": "11152936",
+    "exchange": "kraken",
+    "timestamp": 1777242765882,
+    "iso_time": "2026-04-26T22:32:45.882000+00:00",
+    "side": "sell",
+    "price": 78415.0,
+    "amount": 0.00025505
+  },
+  {
+    "trade_id": "11152937",
+    "exchange": "kraken",
+    "timestamp": 1777242768150,
+    "iso_time": "2026-04-26T22:32:48.150000+00:00",
+    "side": "sell",
+    "price": 78404.9,
+    "amount": 0.00025508
+  },
+  {
+    "trade_id": "11152938",
+    "exchange": "kraken",
+    "timestamp": 1777242769210,
+    "iso_time": "2026-04-26T22:32:49.210000+00:00",
+    "side": "sell",
+    "price": 78394.8,
+    "amount": 0.00025511
+  },
+  {
+    "trade_id": "11152939",
+    "exchange": "kraken",
+    "timestamp": 1777242788130,
+    "iso_time": "2026-04-26T22:33:08.130000+00:00",
+    "side": "sell",
+    "price": 78384.7,
+    "amount": 0.00025515
+  },
+  {
+    "trade_id": "11152940",
+    "exchange": "kraken",
+    "timestamp": 1777242789660,
+    "iso_time": "2026-04-26T22:33:09.660000+00:00",
+    "side": "sell",
+    "price": 78374.6,
+    "amount": 0.00025518
+  },
+  {
+    "trade_id": "11152941",
+    "exchange": "kraken",
+    "timestamp": 1777242790496,
+    "iso_time": "2026-04-26T22:33:10.496000+00:00",
+    "side": "sell",
+    "price": 78364.5,
+    "amount": 0.00025521
+  },
+  {
+    "trade_id": "11152942",
+    "exchange": "kraken",
+    "timestamp": 1777242790599,
+    "iso_time": "2026-04-26T22:33:10.599000+00:00",
+    "side": "sell",
+    "price": 78354.4,
+    "amount": 0.00025525
+  },
+  {
+    "trade_id": "11152943",
+    "exchange": "kraken",
+    "timestamp": 1777242794902,
+    "iso_time": "2026-04-26T22:33:14.902000+00:00",
+    "side": "sell",
+    "price": 78344.3,
+    "amount": 0.00025528
+  },
+  {
+    "trade_id": "11152944",
+    "exchange": "kraken",
+    "timestamp": 1777242794902,
+    "iso_time": "2026-04-26T22:33:14.902000+00:00",
+    "side": "sell",
+    "price": 78344.3,
+    "amount": 0.0015317
+  },
+  {
+    "trade_id": "11152945",
+    "exchange": "kraken",
+    "timestamp": 1777242795758,
+    "iso_time": "2026-04-26T22:33:15.758000+00:00",
+    "side": "sell",
+    "price": 78334.2,
+    "amount": 0.00025531
+  },
+  {
+    "trade_id": "11152946",
+    "exchange": "kraken",
+    "timestamp": 1777242797488,
+    "iso_time": "2026-04-26T22:33:17.488000+00:00",
+    "side": "sell",
+    "price": 78324.1,
+    "amount": 0.00025534
+  },
+  {
+    "trade_id": "11152947",
+    "exchange": "kraken",
+    "timestamp": 1777242799034,
+    "iso_time": "2026-04-26T22:33:19.034000+00:00",
+    "side": "sell",
+    "price": 78314.0,
+    "amount": 0.00025538
+  },
+  {
+    "trade_id": "11152948",
+    "exchange": "kraken",
+    "timestamp": 1777242800296,
+    "iso_time": "2026-04-26T22:33:20.296000+00:00",
+    "side": "sell",
+    "price": 78303.9,
+    "amount": 0.00025541
+  },
+  {
+    "trade_id": "11152949",
+    "exchange": "kraken",
+    "timestamp": 1777242800296,
+    "iso_time": "2026-04-26T22:33:20.296000+00:00",
+    "side": "sell",
+    "price": 78297.1,
+    "amount": 7.243e-05
+  },
+  {
+    "trade_id": "11152950",
+    "exchange": "kraken",
+    "timestamp": 1777242800370,
+    "iso_time": "2026-04-26T22:33:20.370000+00:00",
+    "side": "sell",
+    "price": 78297.1,
+    "amount": 0.00024222
+  },
+  {
+    "trade_id": "11152951",
+    "exchange": "kraken",
+    "timestamp": 1777242800370,
+    "iso_time": "2026-04-26T22:33:20.370000+00:00",
+    "side": "sell",
+    "price": 78293.8,
+    "amount": 0.00025544
+  },
+  {
+    "trade_id": "11152952",
+    "exchange": "kraken",
+    "timestamp": 1777242800370,
+    "iso_time": "2026-04-26T22:33:20.370000+00:00",
+    "side": "sell",
+    "price": 78283.7,
+    "amount": 0.00025548
+  },
+  {
+    "trade_id": "11152953",
+    "exchange": "kraken",
+    "timestamp": 1777242800370,
+    "iso_time": "2026-04-26T22:33:20.370000+00:00",
+    "side": "sell",
+    "price": 78273.6,
+    "amount": 0.00025551
+  },
+  {
+    "trade_id": "11152954",
+    "exchange": "kraken",
+    "timestamp": 1777242800370,
+    "iso_time": "2026-04-26T22:33:20.370000+00:00",
+    "side": "sell",
+    "price": 78271.4,
+    "amount": 0.0003057
+  },
+  {
+    "trade_id": "11152955",
+    "exchange": "kraken",
+    "timestamp": 1777242801125,
+    "iso_time": "2026-04-26T22:33:21.125000+00:00",
+    "side": "buy",
+    "price": 78277.7,
+    "amount": 0.00012776
+  },
+  {
+    "trade_id": "11152956",
+    "exchange": "kraken",
+    "timestamp": 1777242802477,
+    "iso_time": "2026-04-26T22:33:22.477000+00:00",
+    "side": "sell",
+    "price": 78263.5,
+    "amount": 0.00025554
+  },
+  {
+    "trade_id": "11152957",
+    "exchange": "kraken",
+    "timestamp": 1777242804528,
+    "iso_time": "2026-04-26T22:33:24.528000+00:00",
+    "side": "sell",
+    "price": 78253.4,
+    "amount": 0.00025557
+  },
+  {
+    "trade_id": "11152958",
+    "exchange": "kraken",
+    "timestamp": 1777242808216,
+    "iso_time": "2026-04-26T22:33:28.216000+00:00",
+    "side": "sell",
+    "price": 78243.3,
+    "amount": 0.00025561
+  },
+  {
+    "trade_id": "11152959",
+    "exchange": "kraken",
+    "timestamp": 1777242808216,
+    "iso_time": "2026-04-26T22:33:28.216000+00:00",
+    "side": "sell",
+    "price": 78243.3,
+    "amount": 0.00153367
+  },
+  {
+    "trade_id": "11152960",
+    "exchange": "kraken",
+    "timestamp": 1777242812060,
+    "iso_time": "2026-04-26T22:33:32.060000+00:00",
+    "side": "sell",
+    "price": 78244.0,
+    "amount": 0.0001806
+  },
+  {
+    "trade_id": "11152961",
+    "exchange": "kraken",
+    "timestamp": 1777242817712,
+    "iso_time": "2026-04-26T22:33:37.712000+00:00",
+    "side": "buy",
+    "price": 78244.1,
+    "amount": 0.00153367
+  },
+  {
+    "trade_id": "11152962",
+    "exchange": "kraken",
+    "timestamp": 1777242834999,
+    "iso_time": "2026-04-26T22:33:54.999000+00:00",
+    "side": "sell",
+    "price": 78265.9,
+    "amount": 0.00153323
+  },
+  {
+    "trade_id": "11152963",
+    "exchange": "kraken",
+    "timestamp": 1777242838468,
+    "iso_time": "2026-04-26T22:33:58.468000+00:00",
+    "side": "sell",
+    "price": 78243.3,
+    "amount": 0.00025561
+  },
+  {
+    "trade_id": "11152964",
+    "exchange": "kraken",
+    "timestamp": 1777242843956,
+    "iso_time": "2026-04-26T22:34:03.956000+00:00",
+    "side": "sell",
+    "price": 78233.2,
+    "amount": 0.00025564
+  },
+  {
+    "trade_id": "11152965",
+    "exchange": "kraken",
+    "timestamp": 1777242845802,
+    "iso_time": "2026-04-26T22:34:05.802000+00:00",
+    "side": "sell",
+    "price": 78223.1,
+    "amount": 0.00025567
+  },
+  {
+    "trade_id": "11152966",
+    "exchange": "kraken",
+    "timestamp": 1777242846796,
+    "iso_time": "2026-04-26T22:34:06.796000+00:00",
+    "side": "sell",
+    "price": 78213.0,
+    "amount": 0.00025571
+  },
+  {
+    "trade_id": "11152967",
+    "exchange": "kraken",
+    "timestamp": 1777242847736,
+    "iso_time": "2026-04-26T22:34:07.736000+00:00",
+    "side": "sell",
+    "price": 78202.9,
+    "amount": 0.00025574
+  },
+  {
+    "trade_id": "11152968",
+    "exchange": "kraken",
+    "timestamp": 1777242847736,
+    "iso_time": "2026-04-26T22:34:07.736000+00:00",
+    "side": "sell",
+    "price": 78202.9,
+    "amount": 0.00153446
+  },
+  {
+    "trade_id": "11152969",
+    "exchange": "kraken",
+    "timestamp": 1777242849232,
+    "iso_time": "2026-04-26T22:34:09.232000+00:00",
+    "side": "sell",
+    "price": 78192.8,
+    "amount": 0.00025577
+  },
+  {
+    "trade_id": "11152970",
+    "exchange": "kraken",
+    "timestamp": 1777242849709,
+    "iso_time": "2026-04-26T22:34:09.709000+00:00",
+    "side": "sell",
+    "price": 78182.7,
+    "amount": 0.00025581
+  }
+]
