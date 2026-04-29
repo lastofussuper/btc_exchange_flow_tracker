@@ -16,3 +16,4 @@ A demo end-to-end project that ingests BTC-USDT trade data from ccxt and aggrega
 - Neo4j
 - Streamlit
 - Docker Compose
+<img width="951" height="622" alt="visualisation" src="https://github.com/user-attachments/assets/74102692-0712-4a69-9dea-436c29c76248" />
